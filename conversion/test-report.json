@@ -1,0 +1,63 @@
+{
+  "scope": "synthetic checks in JavaScript isolate, no live tracking or GitHub CI",
+  "passed": 14,
+  "total": 14,
+  "results": [
+    {
+      "name": "CTR",
+      "pass": true
+    },
+    {
+      "name": "lead rate",
+      "pass": true
+    },
+    {
+      "name": "CPL",
+      "pass": true
+    },
+    {
+      "name": "CAC",
+      "pass": true
+    },
+    {
+      "name": "unknown numerator",
+      "pass": true
+    },
+    {
+      "name": "zero denominator",
+      "pass": true
+    },
+    {
+      "name": "unknown denominator",
+      "pass": true
+    },
+    {
+      "name": "reported zero retained",
+      "pass": true
+    },
+    {
+      "name": "negative rejected",
+      "pass": true
+    },
+    {
+      "name": "no partial sum",
+      "pass": true
+    },
+    {
+      "name": "period change",
+      "pass": true
+    },
+    {
+      "name": "clicks not leads",
+      "pass": true
+    },
+    {
+      "name": "duplicate lead rejected",
+      "pass": true
+    },
+    {
+      "name": "brand scope",
+      "pass": true
+    }
+  ]
+}
