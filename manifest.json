@@ -1,8 +1,8 @@
 {
   "name": "Marketing Super Brain 360",
-  "version": "1.1.0",
-  "status": "modules_documented_and_reference_tests_partial_live_integration",
-  "runtime": "not_activated",
+  "version": "1.2.0",
+  "status": "supervised_handoff_ready",
+  "runtime": "dot_activation_not_confirmed",
   "operational_memory": "Google Drive",
   "version_control": "GitHub",
   "public_safe_only": true,
@@ -16,5 +16,14 @@
   "delivery_checkpoint": "governance/operational-checkpoint-v1.1.md",
   "evolution_module": "evolution/core.mjs",
   "evolution_unit_report": "evolution/test-report.json",
-  "operational_acceptance": "pending"
+  "operational_acceptance": "partial_current_chat_readback_only",
+  "activation_protocol": "governance/activation-v1.2.md",
+  "activation_audit": "tests/activation-audit-v1.2.md",
+  "synthetic_reports": {
+    "memory": 19,
+    "content_factory": 12,
+    "conversion": 14,
+    "evolution": 22,
+    "total": 67
+  }
 }
