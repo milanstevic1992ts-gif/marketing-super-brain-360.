@@ -1,0 +1,83 @@
+{
+  "scope": "synthetic unit checks, in-memory functions executed in JavaScript runtime before commit; no GitHub CI or live Drive test",
+  "passed": 19,
+  "total": 19,
+  "results": [
+    {
+      "name": "immutable append",
+      "pass": true
+    },
+    {
+      "name": "revision lease",
+      "pass": true
+    },
+    {
+      "name": "no direct verification",
+      "pass": true
+    },
+    {
+      "name": "no self review",
+      "pass": true
+    },
+    {
+      "name": "missing source",
+      "pass": true
+    },
+    {
+      "name": "duplicate",
+      "pass": true
+    },
+    {
+      "name": "brand isolation",
+      "pass": true
+    },
+    {
+      "name": "access isolation",
+      "pass": true
+    },
+    {
+      "name": "expiry",
+      "pass": true
+    },
+    {
+      "name": "verified recall",
+      "pass": true
+    },
+    {
+      "name": "unverified excluded",
+      "pass": true
+    },
+    {
+      "name": "scope required",
+      "pass": true
+    },
+    {
+      "name": "public export is metadata only",
+      "pass": true
+    },
+    {
+      "name": "no access downgrade",
+      "pass": true
+    },
+    {
+      "name": "cross brand relation",
+      "pass": true
+    },
+    {
+      "name": "no claim rewrite",
+      "pass": true
+    },
+    {
+      "name": "conflict blocks promotion",
+      "pass": true
+    },
+    {
+      "name": "retirement removes recall",
+      "pass": true
+    },
+    {
+      "name": "owner approval strategic",
+      "pass": true
+    }
+  ]
+}

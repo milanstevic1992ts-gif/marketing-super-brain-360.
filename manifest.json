@@ -1,7 +1,7 @@
 {
   "name": "Marketing Super Brain 360",
-  "version": "0.1.0",
-  "status": "foundation",
+  "version": "0.2.0",
+  "status": "memory_core_reference",
   "runtime": "not_activated",
   "operational_memory": "Google Drive",
   "version_control": "GitHub",
@@ -10,5 +10,7 @@
     "schemas/knowledge.schema.json",
     "schemas/experiment.schema.json"
   ],
-  "gates": "tests/acceptance.md"
+  "gates": "tests/acceptance.md",
+  "reference_module": "memory-core/core.mjs",
+  "unit_report": "memory-core/test-report.json"
 }

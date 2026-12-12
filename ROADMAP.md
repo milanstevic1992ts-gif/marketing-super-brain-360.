@@ -1,17 +1,17 @@
-# Roadmap v0.1
-- S01: architettura Drive, cartelle create e verificate.
-- S02: costituzione e architettura self-learning, specifica iniziale.
-- S03: master prompt, bozza iniziale.
-- S04: indice della memoria da implementare in Drive.
-- S05: knowledge graph da implementare e validare.
-- S06: retrieval da collaudare.
-- S07: Learning Lab operativo da creare.
-- S08: self-evaluation da testare.
-- S09: consolidamento e controllo revisioni da testare.
-- S10: ricerca permanente da autorizzare.
-- S11: WordPress: collegamento e prova in bozza.
-- S12: Meta: collegamento e prova supervisionata.
-- S13: analytics e attribuzione: collegamenti e qualità dati.
-- S14: GitHub privato, snapshot, verifica restore.
-- S15: collaudo, mandato e attivazione.
-Nessuna automazione o pubblicazione è attiva per effetto di questa release.
+# Roadmap v0.2
+- S01: Drive structure created and verified.
+- S02: constitution and architecture documented.
+- S03: master prompt initial version.
+- S04: portable memory index and review templates; live Drive register pending.
+- S05: reference relation checks implemented; full graph and experiment references pending.
+- S06: lexical reference retrieval and synthetic tests implemented; live retrieval pending.
+- S07: learning inbox and review templates; live Learning Lab pending.
+- S08: self-evaluation protocol; runtime audit pending.
+- S09: revision and promotion guards tested with synthetic data; persistent atomic storage and trusted reviewer integration pending.
+- S10: permanent research authorization pending.
+- S11: WordPress draft integration pending.
+- S12: Meta supervised integration pending.
+- S13: analytics and attribution pending.
+- S14: private GitHub, snapshot and restore pending.
+- S15: end-to-end gates and activation pending.
+No external publication or automation activated.
