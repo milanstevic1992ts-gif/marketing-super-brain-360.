@@ -1,0 +1,45 @@
+{
+  "version": "1.6.0",
+  "status": "candidate taxonomy, no trained classifier",
+  "rooms": [
+    "bagno",
+    "cucina",
+    "soggiorno",
+    "camera",
+    "corridoio",
+    "terrazzo",
+    "esterno",
+    "altro",
+    "unknown"
+  ],
+  "visible_features": [
+    "demolizione visibile",
+    "supporto esposto",
+    "tubazioni visibili",
+    "struttura metallica",
+    "lastre cartongesso",
+    "giunti e stuccatura",
+    "piastrelle",
+    "pavimento",
+    "rivestimento",
+    "piatto doccia",
+    "sanitari",
+    "macchia o alterazione superficiale",
+    "crepa visibile",
+    "finitura",
+    "unknown"
+  ],
+  "phase": [
+    "before",
+    "during",
+    "after",
+    "detail",
+    "unknown"
+  ],
+  "rules": [
+    "visible observation is not hidden construction method",
+    "do not diagnose moisture origin from pixels",
+    "do not infer product brand, compliance, price, dates or sequence without evidence",
+    "phase proposals need confirmation before portfolio use"
+  ]
+}
