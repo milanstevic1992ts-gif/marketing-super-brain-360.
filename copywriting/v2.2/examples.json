@@ -1,0 +1,66 @@
+{
+  "version": "2.2.0",
+  "status": "illustrative drafts, not approved for publication",
+  "examples": [
+    {
+      "id": "bathroom-budget",
+      "intent": "compare",
+      "objection": "spese impreviste",
+      "weak": "Il bagno dei tuoi sogni al miglior prezzo!",
+      "headline": "Rifare il bagno: quali voci controllare nel preventivo?",
+      "opening": "Prima di confrontare due preventivi, verifica che comprendano le stesse lavorazioni: demolizioni, ripristini, posa e voci impiantistiche da concordare.",
+      "proof": "Use owner-approved scope or anonymized actual quote, never invent a price.",
+      "cta": "Confronta le lavorazioni del tuo progetto con noi."
+    },
+    {
+      "id": "shower-waterproofing",
+      "intent": "learn",
+      "objection": "qualità nascosta",
+      "weak": "Doccia impermeabile garantita per sempre!",
+      "headline": "Doccia nuova: cosa controllare prima di posare le piastrelle",
+      "opening": "Il rivestimento è la parte visibile. Fondo, raccordi e sistema impermeabilizzante meritano una valutazione separata prima della posa.",
+      "proof": "Use confirmed actual process images or labeled technical illustrations; verify technical source.",
+      "cta": "Leggi come viene organizzata la ristrutturazione del bagno."
+    },
+    {
+      "id": "damp-wall",
+      "intent": "learn",
+      "objection": "problema ricorrente",
+      "weak": "Elimina la muffa per sempre!",
+      "headline": "Perché la muffa ritorna dopo la pittura?",
+      "opening": "La pittura può migliorare la superficie, ma la scelta del trattamento dipende dalla causa dell'umidità. Una foto non basta per stabilirla.",
+      "proof": "Technical sources; no remote diagnosis.",
+      "cta": "Invia foto e descrivi quando compare il problema, per capire quale verifica serve."
+    },
+    {
+      "id": "occupied-home",
+      "intent": "compare",
+      "objection": "disagio",
+      "weak": "Ristrutturiamo senza stress e senza polvere!",
+      "headline": "Ristrutturare mentre si vive in casa: cosa organizzare prima",
+      "opening": "Accessi, protezioni, spazi utilizzabili e sequenza delle lavorazioni sono aspetti da discutere prima dell'inizio.",
+      "proof": "Only describe actual agreed site practice.",
+      "cta": "Raccontaci come utilizzi gli ambienti durante i lavori."
+    },
+    {
+      "id": "spc",
+      "intent": "compare",
+      "objection": "scelta tecnica",
+      "weak": "SPC perfetto su qualsiasi pavimento!",
+      "headline": "SPC sopra le piastrelle: quando valutare il supporto",
+      "opening": "Planarità, stabilità del pavimento esistente e condizioni richieste dal produttore sono verifiche da considerare prima di scegliere la posa.",
+      "proof": "Manufacturer instructions for actual system.",
+      "cta": "Scopri quali verifiche fare prima della posa."
+    },
+    {
+      "id": "case-story",
+      "intent": "contact",
+      "objection": "fiducia",
+      "weak": "Un altro capolavoro firmato da noi!",
+      "headline": "Un bagno tra toni caldi e rivestimento blu",
+      "opening": "Le immagini mostrano il pavimento effetto legno e il contrasto cromatico della doccia. Raccontare le fasi soltanto se confermate.",
+      "proof": "Real approved photos, confirmed authorship and phase; no private address.",
+      "cta": "Stai valutando un bagno simile? Descrivi il tuo progetto."
+    }
+  ]
+}
