@@ -1,0 +1,48 @@
+{
+  "version": "1.5.0",
+  "status": "candidate_styles_review_required",
+  "styles": [
+    {
+      "id": "architectural-editorial",
+      "goal": "premium visual coherence",
+      "composition": "generous whitespace, asymmetric editorial grid, architectural verticals, strong single headline",
+      "prompt": "Architectural editorial photograph of [subject], believable geometry and materials, soft directional daylight, natural neutral colors, calm precise framing, reserved negative space [position], no words, no logo. Illustrative concept only.",
+      "use": "covers, service education"
+    },
+    {
+      "id": "technical-intelligence",
+      "goal": "explain one construction principle",
+      "composition": "single annotated cross-section or clean axonometric view, labels added separately after technical review",
+      "prompt": "Clear educational sectional illustration of [verified construction principle], only layers confirmed in source brief, neutral background, clean linework, no invented measurements, no text, no brand. Concept diagram, not evidence.",
+      "use": "technical carousels"
+    },
+    {
+      "id": "craftsmanship",
+      "goal": "communicate workmanship",
+      "composition": "macro details, texture and restrained crop; real source photo preferred",
+      "prompt": "Creative illustrative macro of [material or craft detail], realistic texture and natural lighting, no exaggerated finish, no logo or text; never present as a completed client project.",
+      "use": "detail-led posts"
+    },
+    {
+      "id": "transformation",
+      "goal": "document change",
+      "composition": "matched real photos when possible; separate cards with confirmed phase labels; no generated missing phase",
+      "prompt": "LAYOUT ONLY: arrange two authorized project photographs with accurate phase labels, equal crop scale where practical, no generative alteration or invented before/after.",
+      "use": "real case studies"
+    },
+    {
+      "id": "problem-solution",
+      "goal": "recognition and practical help",
+      "composition": "problem context then solution principle; avoid scary exaggeration",
+      "prompt": "Illustrative editorial image explaining [verified problem], realistic scale, restrained visual tension, useful negative space, no fictional claim of local work, no words.",
+      "use": "infiltration, damp, repair education"
+    },
+    {
+      "id": "minimal-campaign",
+      "goal": "direct local contact",
+      "composition": "one headline, one relevant visual, one CTA, readable typography and strong contrast",
+      "prompt": "Original clean advertising background for [service], single focal point, subtle construction material texture, open space for separately typeset headline and CTA, no text, no logo, illustrative.",
+      "use": "promotional banners"
+    }
+  ]
+}
