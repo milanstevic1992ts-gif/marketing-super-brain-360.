@@ -1,0 +1,15 @@
+{
+  "scope": "Local Python unittest on generated JPEG/PNG/WebP fixtures, not real project photographs; Pillow 12.3.0",
+  "passed": 5,
+  "total": 5,
+  "tests": [
+    "formats and originals unchanged",
+    "EXIF orientation",
+    "transparency rejected",
+    "unsupported format rejected",
+    "corrupt input rejected"
+  ],
+  "source_sha256": "cdd9e3bf65e9f69a5230bbd279c276be7954368cee84d6212d97aa99aa6e23a9",
+  "test_sha256": "72fdde20ce4f00f473aeb5a9a6cd78b5f183c4971d6663853c364596a929f1b7",
+  "warning": "getdata deprecated in Pillow 12.3; compatibility update needed before Pillow 14; run dependency/security checks before deployment"
+}
