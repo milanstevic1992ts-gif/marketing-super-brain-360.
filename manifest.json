@@ -1,6 +1,6 @@
 {
   "name": "Marketing Super Brain 360",
-  "version": "1.2.0",
+  "version": "1.3.0",
   "status": "supervised_handoff_ready",
   "runtime": "dot_activation_not_confirmed",
   "operational_memory": "Google Drive",
@@ -25,5 +25,10 @@
     "conversion": 14,
     "evolution": 22,
     "total": 67
-  }
+  },
+  "editorial_design": "operations/editorial-design-system-v1.3.md",
+  "real_to_content": "operations/real-to-content-v1.3.md",
+  "continuous_memory": "learning/continuous-memory-v1.2.md",
+  "agent_portability": "governance/agent-portability-v1.3.md",
+  "portability_acceptance": "pending_fresh_agent_restore_test"
 }
