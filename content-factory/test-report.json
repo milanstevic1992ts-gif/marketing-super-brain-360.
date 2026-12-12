@@ -1,0 +1,55 @@
+{
+  "scope": "synthetic reference checks executed in JS isolate; no CI or live publish",
+  "passed": 12,
+  "total": 12,
+  "results": [
+    {
+      "name": "draft to review",
+      "pass": true
+    },
+    {
+      "name": "no direct publish",
+      "pass": true
+    },
+    {
+      "name": "no approval without assets",
+      "pass": true
+    },
+    {
+      "name": "stale revision",
+      "pass": true
+    },
+    {
+      "name": "no publication permission",
+      "pass": true
+    },
+    {
+      "name": "no provider confirmation",
+      "pass": true
+    },
+    {
+      "name": "no draft destination",
+      "pass": true
+    },
+    {
+      "name": "version approval invalidated",
+      "pass": true
+    },
+    {
+      "name": "confirmed publication",
+      "pass": true
+    },
+    {
+      "name": "duplicate detection",
+      "pass": true
+    },
+    {
+      "name": "brand separation",
+      "pass": true
+    },
+    {
+      "name": "unconfirmed audit",
+      "pass": true
+    }
+  ]
+}
