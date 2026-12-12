@@ -1,6 +1,6 @@
 {
   "name": "Marketing Super Brain 360",
-  "version": "1.4.0",
+  "version": "1.5.0",
   "status": "supervised_handoff_ready",
   "runtime": "dot_activation_not_confirmed",
   "operational_memory": "Google Drive",
@@ -33,5 +33,10 @@
   "portability_acceptance": "pending_fresh_agent_restore_test",
   "wordpress_design_library": "wordpress-design/v1.4/README.md",
   "wordpress_design_report": "wordpress-design/v1.4/test-report.json",
-  "wordpress_design_acceptance": "candidate_library_synthetic_pass_live_preview_pending"
+  "wordpress_design_acceptance": "candidate_library_synthetic_pass_live_preview_pending",
+  "creative_library": "creative/v1.5/README.md",
+  "creative_styles": "creative/v1.5/styles.json",
+  "creative_formats": "creative/v1.5/formats.json",
+  "creative_unit_report": "creative/v1.5/test-report.json",
+  "creative_acceptance": "candidate_library_synthetic_pass_image_generation_and_pixel_review_pending"
 }
