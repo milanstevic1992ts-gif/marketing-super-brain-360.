@@ -1,0 +1,70 @@
+{
+  "instance": "demo-muffa",
+  "preview": true,
+  "intent": "learn",
+  "kicker": "Guide tecniche · manutenzione",
+  "title": "Muffa sulle pareti: perché ritorna dopo la pittura?",
+  "lead": "Capire il problema prima di scegliere il trattamento.",
+  "direct_answer": "Una pittura antimuffa può aiutare in determinate condizioni, ma non risolve necessariamente la causa dell'umidità.",
+  "sections": [
+    {
+      "heading": "Individuare la causa",
+      "paragraphs": [
+        "Prima di intervenire è importante distinguere le possibili origini del problema."
+      ]
+    },
+    {
+      "heading": "Condensa oppure infiltrazioni?",
+      "paragraphs": [
+        "Sono fenomeni diversi e possono richiedere interventi differenti."
+      ],
+      "cards": [
+        {
+          "heading": "Condensa",
+          "text": "Possibile relazione con umidità interna e superfici fredde."
+        },
+        {
+          "heading": "Infiltrazioni",
+          "text": "Possibile ingresso di acqua dall'esterno o dagli impianti."
+        }
+      ]
+    },
+    {
+      "heading": "Gli errori da evitare",
+      "paragraphs": [
+        "Una valutazione preliminare aiuta a scegliere l'intervento."
+      ],
+      "points": [
+        "Coprire le macchie senza valutare la causa",
+        "Confondere un miglioramento estetico con la risoluzione del problema"
+      ]
+    }
+  ],
+  "ctas": [
+    {
+      "role": "secondary",
+      "position": "after_value",
+      "kind": "contact",
+      "value_delivered": true,
+      "title": "La muffa continua a ritornare?",
+      "text": "Invia fotografie per una prima valutazione.",
+      "url": "/contatto-demo/",
+      "label": "Invia le foto"
+    },
+    {
+      "role": "primary",
+      "position": "end",
+      "kind": "contact",
+      "title": "Parliamo del tuo problema.",
+      "text": "Richiedi una valutazione.",
+      "url": "/preventivo-demo/",
+      "label": "Richiedi una valutazione"
+    }
+  ],
+  "related": [
+    {
+      "label": "Preparazione delle pareti",
+      "url": "/guida-demo/"
+    }
+  ]
+}
