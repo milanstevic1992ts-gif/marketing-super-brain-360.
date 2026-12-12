@@ -1,0 +1,45 @@
+{
+  "version": "1.5.0",
+  "masters": {
+    "landscape": [
+      3840,
+      2160
+    ],
+    "vertical": [
+      2160,
+      3840
+    ],
+    "carousel": [
+      3072,
+      3840
+    ],
+    "square": [
+      3840,
+      3840
+    ]
+  },
+  "delivery": {
+    "carousel": [
+      1080,
+      1350
+    ],
+    "stories": [
+      1080,
+      1920
+    ],
+    "reel": [
+      1080,
+      1920
+    ],
+    "web": "responsive WebP or JPEG, preserve aspect ratio"
+  },
+  "quality": {
+    "native_or_vector_preferred": true,
+    "disclose_upscale": true,
+    "check_effective_crop": true,
+    "normal_contrast": 4.5,
+    "large_contrast": 3,
+    "platform_preview_required": true
+  },
+  "status": "design targets, not provider validation"
+}
