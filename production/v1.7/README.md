@@ -9,9 +9,11 @@ This is a portable planner and gate library, not a running autonomous publisher.
 6. Measure outcomes using conversion protocol; unavailable metrics null. Record useful successes, failed variants, sources, corrections and future experiment in Learning Lab. Preserve records and approvals, no automatic promotion. Next session reuses prior verified lessons and reports actual effect.
 ## Implementation boundaries
 Planner consumes complete validated inventory and external review declarations. It cannot authenticate reviewer, check image pixels, verify licenses, execute external actions or provide persistent locks. The reference snapshot is canonical JSON of source IDs/revisions, not a content hash; verify provider revisions or cryptographic checksums. Scope confirmation and actual current knowledge retrieval must happen outside planner. Reconcile cross-channel partial success per output. Persist state atomically or use a single writer; no transaction/automation installed here.
-Run node production/v1.7/core.test.mjs. Unit tests are synthetic. Integrated module fixture, real project, browser/Meta previews, actual learning persistence across Dot sessions and owner-approved publishing remain separate gates.
+Run node production/v1.7/core.test.mjs. Unit tests are synthetic. Integrated synthetic module fixture executed separately (integration-report.json); real project, browser/Meta previews, actual learning persistence across Dot sessions and owner-approved publishing remain separate gates.
 ## Research
 Google Drive changes and cursor checkpoints: https://developers.google.com/workspace/drive/api/guides/manage-changes
 WordPress post/page revisions: https://developer.wordpress.org/rest-api/reference/post-revisions/ and https://developer.wordpress.org/rest-api/reference/page-revisions/
 n8n execution history/retries concept: https://docs.n8n.io/workflows/executions/all-executions/
 Take the principles of checkpointing, revision recovery and traceable retries; do not install n8n or introduce another app.
+
+The S17 integration report demonstrates actual execution of read-back Memory Core append/retrieve, photo and creative declaration checks, production planner, WordPress article/project preview renderer, and Content Factory transitions. It is not a live workflow or independent approval. Before delivery re-read current source snapshot and compare to reviewed artifact; a new source revision invalidates stale preparation/approval for changed content. The planner and delivery gate alone do not retrieve current external state.
