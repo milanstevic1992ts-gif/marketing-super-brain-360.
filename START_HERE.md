@@ -1,4 +1,4 @@
-# START HERE — MSB360 v2.3
+# START HERE — MSB360 v2.4
 Marketing-only brain. Read the actual current owner mandate and manifest; they define scope and effective permissions. Never assume runtime activation from documentation. Preserve all earlier revisions. No private records on public Git.
 ## Wake-up sequence
 1. governance/constitution.md and prompts/master-system.md
@@ -6,7 +6,7 @@ Marketing-only brain. Read the actual current owner mandate and manifest; they d
 3. Authorized private Drive brand reference, including S21 approved editorial direction, current checkpoint and job register
 4. learning/continuous-memory-v1.2.md and applicable Memory Core retrieval
 5. editorial/v2.1/README.md (writing, CTA, planning and competitor research), wordpress-design/v1.4/README.md (other page families), creative/v1.5/README.md, photo/v1.6/README.md, production/v1.7/README.md
-6. copywriting/v2.2/README.md (reader intent, evidence, objections, language, CTA and measurement), then seo/v2.3/README.md (keyword mapping, existing-page decisions and measurement), and applicable Meta, conversion, measurement and learning protocols
+6. copywriting/v2.2/README.md (reader intent, evidence, objections, language, CTA and measurement), then seo/v2.3/README.md (keyword mapping, existing-page decisions and measurement), competitor/v2.4/README.md (public evidence, own-page comparison and opportunity hypotheses), and applicable Meta, conversion, measurement and learning protocols
 Use the owner-approved visual direction as a stable reference. Candidate HTML implementation must pass live previews and review; no autonomous redesign or publication beyond authorization. Learn continuously, preserve evidence and corrections, verify private write/readback and retrieve prior knowledge next session. Never overwrite validated knowledge. Do not duplicate existing campaigns or tasks. If missing access, report explicitly.
 ## Recovery
 Use private snapshot and inventory, pinned public DNA index portability/v2.0/dna-index.json. Index is not a full offline source clone. Fresh-agent restore test remains pending; confirm actual scope and access.
