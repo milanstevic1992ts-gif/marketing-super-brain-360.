@@ -1,0 +1,92 @@
+{
+  "scope": "read-back JavaScript modules executed together with synthetic declarations; no actual photo inspection, external I/O, image/video generation or publication",
+  "passed": 10,
+  "total": 10,
+  "checks": [
+    {
+      "name": "memory actual append and retrieve",
+      "pass": true
+    },
+    {
+      "name": "photo core accepts synthetic fixture",
+      "pass": true
+    },
+    {
+      "name": "creative core accepts synthetic fixture",
+      "pass": true
+    },
+    {
+      "name": "planner recalls actual memory output",
+      "pass": true
+    },
+    {
+      "name": "planner gives eight output slots",
+      "pass": true
+    },
+    {
+      "name": "actual WordPress article renderer",
+      "pass": true
+    },
+    {
+      "name": "project preview cannot be mistaken for real output",
+      "pass": true
+    },
+    {
+      "name": "factory actual transition to review",
+      "pass": true
+    },
+    {
+      "name": "preview blocked by production gate",
+      "pass": true
+    },
+    {
+      "name": "no automatic publication",
+      "pass": true
+    }
+  ],
+  "fixture": {
+    "recall": [
+      {
+        "id": "synthetic-lesson",
+        "revision": 4
+      }
+    ],
+    "slots": [
+      {
+        "slot": "case-page",
+        "action": "prepare"
+      },
+      {
+        "slot": "technical-article",
+        "action": "prepare"
+      },
+      {
+        "slot": "service-update",
+        "action": "proposal_only"
+      },
+      {
+        "slot": "facebook",
+        "action": "prepare"
+      },
+      {
+        "slot": "carousel",
+        "action": "prepare"
+      },
+      {
+        "slot": "reel",
+        "action": "prepare"
+      },
+      {
+        "slot": "stories",
+        "action": "prepare"
+      },
+      {
+        "slot": "creative",
+        "action": "prepare"
+      }
+    ],
+    "rendered_article_bytes": 5407,
+    "rendered_project_bytes": 4861,
+    "workflow_status": "review"
+  }
+}
