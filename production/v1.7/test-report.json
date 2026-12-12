@@ -1,0 +1,127 @@
+{
+  "scope": "30 synthetic planner and declared review/authorization checks executed in JS isolate; no external delivery, scheduler or production runtime",
+  "passed": 30,
+  "total": 30,
+  "results": [
+    {
+      "name": "eight output types",
+      "pass": true
+    },
+    {
+      "name": "stable snapshot ordering",
+      "pass": true
+    },
+    {
+      "name": "different source revision",
+      "pass": true
+    },
+    {
+      "name": "duplicate file ID blocked",
+      "pass": true
+    },
+    {
+      "name": "partial upload waits",
+      "pass": true
+    },
+    {
+      "name": "stale inventory waits",
+      "pass": true
+    },
+    {
+      "name": "no preparation authorization",
+      "pass": true
+    },
+    {
+      "name": "confirmed case plan",
+      "pass": true
+    },
+    {
+      "name": "unconfirmed case blocked",
+      "pass": true
+    },
+    {
+      "name": "stale photo evidence blocked",
+      "pass": true
+    },
+    {
+      "name": "intent overlap gate",
+      "pass": true
+    },
+    {
+      "name": "service change proposal only",
+      "pass": true
+    },
+    {
+      "name": "same revision reuse",
+      "pass": true
+    },
+    {
+      "name": "unknown outcome reconcile",
+      "pass": true
+    },
+    {
+      "name": "published revision not new post",
+      "pass": true
+    },
+    {
+      "name": "duplicate register blocked",
+      "pass": true
+    },
+    {
+      "name": "stable output key across revisions",
+      "pass": true
+    },
+    {
+      "name": "brand separation",
+      "pass": true
+    },
+    {
+      "name": "verified scoped recall only",
+      "pass": true
+    },
+    {
+      "name": "no auto publication",
+      "pass": true
+    },
+    {
+      "name": "complete review",
+      "pass": true
+    },
+    {
+      "name": "preview blocked",
+      "pass": true
+    },
+    {
+      "name": "unsaved learning blocks review",
+      "pass": true
+    },
+    {
+      "name": "no approval blocked",
+      "pass": true
+    },
+    {
+      "name": "changed artifact blocked",
+      "pass": true
+    },
+    {
+      "name": "wrong account blocked",
+      "pass": true
+    },
+    {
+      "name": "wrong destination blocked",
+      "pass": true
+    },
+    {
+      "name": "uncertain write reconciled",
+      "pass": true
+    },
+    {
+      "name": "existing publication not duplicated",
+      "pass": true
+    },
+    {
+      "name": "delivery eligibility not publication",
+      "pass": true
+    }
+  ]
+}
