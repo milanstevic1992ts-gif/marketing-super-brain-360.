@@ -1,0 +1,34 @@
+{
+  "version": "0.8.0",
+  "status": "design_defaults_not_provider_certification",
+  "carousel": {
+    "width": 1080,
+    "height": 1350,
+    "ratio": "4:5",
+    "slides": 7,
+    "margin_px": 76,
+    "sequence": [
+      "hook",
+      "principle",
+      "detail_1",
+      "detail_2",
+      "detail_3",
+      "checklist",
+      "cta"
+    ]
+  },
+  "vertical_video": {
+    "width": 1080,
+    "height": 1920,
+    "ratio": "9:16",
+    "safe_area": "verify in actual placement"
+  },
+  "accessibility": {
+    "normal_text_contrast_target": 4.5,
+    "large_text_contrast_target": 3,
+    "alt_text": true,
+    "subtitles": true
+  },
+  "asset_policy": "original authorized assets or explicitly illustrative visuals; no fabricated project evidence",
+  "publish": false
+}
