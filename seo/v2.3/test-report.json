@@ -1,0 +1,95 @@
+{
+  "scope": "synthetic checks executed in JS isolate; no crawl, ranking or real GSC data",
+  "passed": 22,
+  "total": 22,
+  "results": [
+    {
+      "name": "normalized title",
+      "pass": true
+    },
+    {
+      "name": "duplicate candidate",
+      "pass": true
+    },
+    {
+      "name": "title not proof",
+      "pass": true
+    },
+    {
+      "name": "empty title excluded",
+      "pass": true
+    },
+    {
+      "name": "duplicate ID rejected",
+      "pass": true
+    },
+    {
+      "name": "inventory gate",
+      "pass": true
+    },
+    {
+      "name": "inspect content",
+      "pass": true
+    },
+    {
+      "name": "improve existing draft",
+      "pass": true
+    },
+    {
+      "name": "preserve live page",
+      "pass": true
+    },
+    {
+      "name": "reuse",
+      "pass": true
+    },
+    {
+      "name": "private review",
+      "pass": true
+    },
+    {
+      "name": "new topic with evidence",
+      "pass": true
+    },
+    {
+      "name": "no filler",
+      "pass": true
+    },
+    {
+      "name": "CTR",
+      "pass": true
+    },
+    {
+      "name": "demo blocked",
+      "pass": true
+    },
+    {
+      "name": "zero impressions null",
+      "pass": true
+    },
+    {
+      "name": "scope mismatch",
+      "pass": true
+    },
+    {
+      "name": "invalid counts",
+      "pass": true
+    },
+    {
+      "name": "multi URL observation",
+      "pass": true
+    },
+    {
+      "name": "multi URL not proof",
+      "pass": true
+    },
+    {
+      "name": "different scope not overlap",
+      "pass": true
+    },
+    {
+      "name": "no demo overlap",
+      "pass": true
+    }
+  ]
+}
