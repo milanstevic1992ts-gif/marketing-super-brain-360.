@@ -1,6 +1,6 @@
 {
   "name": "Marketing Super Brain 360",
-  "version": "2.2.0",
+  "version": "2.3.0",
   "status": "agent_handoff_ready",
   "runtime": "dot_activation_not_confirmed",
   "operational_memory": "Google Drive",
@@ -56,5 +56,8 @@
   "brand_reference": "retrieve S21 approved editorial reference from authorized private brand folder",
   "copywriting_library": "copywriting/v2.2/README.md",
   "copywriting_unit_report": "copywriting/v2.2/test-report.json",
-  "copywriting_acceptance": "reference_rules_synthetic_pass_live_editorial_review_and_conversion_test_pending"
+  "copywriting_acceptance": "reference_rules_synthetic_pass_live_editorial_review_and_conversion_test_pending",
+  "seo_library": "seo/v2.3/README.md",
+  "seo_unit_report": "seo/v2.3/test-report.json",
+  "seo_acceptance": "reference_checks_pass_live_inventory_read_searchconsole_entitlement_blocked"
 }
