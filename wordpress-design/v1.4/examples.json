@@ -1,0 +1,113 @@
+{
+  "article": {
+    "instance": "demo",
+    "preview": true,
+    "kicker": "Edilizia · guida pratica",
+    "title": "Preparare un bagno da ristrutturare",
+    "lead": "Un esempio di impaginazione per valutare la struttura e la leggibilità.",
+    "cta": {
+      "title": "Parliamo del tuo progetto",
+      "text": "Raccogli le informazioni utili prima di richiedere una valutazione.",
+      "url": "/preventivo/",
+      "label": "Richiedi una valutazione"
+    },
+    "summary": "Prima delle finiture, è utile valutare condizioni, vincoli e obiettivi.",
+    "sections": [
+      {
+        "title": "Valuta le condizioni iniziali",
+        "paragraphs": [
+          "Documenta lo stato delle superfici e le esigenze di chi utilizzerà il bagno."
+        ]
+      },
+      {
+        "title": "Definisci le lavorazioni",
+        "paragraphs": [
+          "Confronta le soluzioni e verifica i dettagli tecnici con i professionisti coinvolti."
+        ]
+      }
+    ],
+    "mistakes": [
+      "Scegliere le finiture prima di definire gli interventi."
+    ],
+    "faq": [
+      {
+        "question": "Quali informazioni preparare?",
+        "answer": "Fotografie, misure indicative ed esigenze principali."
+      }
+    ]
+  },
+  "service": {
+    "instance": "demo",
+    "preview": true,
+    "kicker": "Edilizia · guida pratica",
+    "title": "Ristrutturazione bagno",
+    "lead": "Un esempio di impaginazione per valutare la struttura e la leggibilità.",
+    "cta": {
+      "title": "Parliamo del tuo progetto",
+      "text": "Raccogli le informazioni utili prima di richiedere una valutazione.",
+      "url": "/preventivo/",
+      "label": "Richiedi una valutazione"
+    },
+    "services": [
+      {
+        "title": "Preparazione",
+        "text": "Valutazione delle condizioni esistenti."
+      },
+      {
+        "title": "Rivestimenti",
+        "text": "Scelta e pianificazione delle finiture."
+      }
+    ],
+    "steps": [
+      "Sopralluogo",
+      "Definizione delle lavorazioni",
+      "Organizzazione delle fasi"
+    ],
+    "scope": "Materiali, impianti e lavorazioni da concordare."
+  },
+  "project": {
+    "instance": "demo",
+    "preview": true,
+    "kicker": "Edilizia · guida pratica",
+    "title": "Scheda cantiere — modello",
+    "lead": "Un esempio di impaginazione per valutare la struttura e la leggibilità.",
+    "cta": {
+      "title": "Parliamo del tuo progetto",
+      "text": "Raccogli le informazioni utili prima di richiedere una valutazione.",
+      "url": "/preventivo/",
+      "label": "Richiedi una valutazione"
+    },
+    "initial": "Da compilare con informazioni confermate.",
+    "work": "Da compilare dopo la verifica delle lavorazioni.",
+    "result": "Non è ancora presente un risultato reale.",
+    "lesson": "Da ricavare dal caso documentato."
+  },
+  "landing": {
+    "instance": "demo",
+    "preview": true,
+    "kicker": "Edilizia · guida pratica",
+    "title": "Raccontaci il tuo progetto",
+    "lead": "Un esempio di impaginazione per valutare la struttura e la leggibilità.",
+    "cta": {
+      "title": "Parliamo del tuo progetto",
+      "text": "Raccogli le informazioni utili prima di richiedere una valutazione.",
+      "url": "/preventivo/",
+      "label": "Richiedi una valutazione"
+    },
+    "benefits": [
+      {
+        "title": "Descrivi il lavoro",
+        "text": "Indica la tipologia di intervento."
+      },
+      {
+        "title": "Aggiungi i dettagli",
+        "text": "Misure indicative e fotografie sono utili."
+      }
+    ],
+    "steps": [
+      "Apri il modulo esistente",
+      "Compila i dati richiesti",
+      "Verifica la richiesta prima dell'invio"
+    ]
+  }
+}
