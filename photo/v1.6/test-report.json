@@ -1,0 +1,119 @@
+{
+  "scope": "synthetic grayscale pixel fixtures and supplied metadata checks executed in JS isolate; no real photo, image decoder, vision model, Drive event, or CI test",
+  "passed": 28,
+  "total": 28,
+  "results": [
+    {
+      "name": "increasing pixel hash",
+      "pass": true
+    },
+    {
+      "name": "decreasing pixel hash",
+      "pass": true
+    },
+    {
+      "name": "opposite hashes",
+      "pass": true
+    },
+    {
+      "name": "same hash distance",
+      "pass": true
+    },
+    {
+      "name": "bad pixels rejected",
+      "pass": true
+    },
+    {
+      "name": "same source revision",
+      "pass": true
+    },
+    {
+      "name": "exact hash",
+      "pass": true
+    },
+    {
+      "name": "similar not exact",
+      "pass": true
+    },
+    {
+      "name": "different visual hash",
+      "pass": true
+    },
+    {
+      "name": "cross project isolation",
+      "pass": true
+    },
+    {
+      "name": "cross brand isolation",
+      "pass": true
+    },
+    {
+      "name": "missing fingerprint unknown",
+      "pass": true
+    },
+    {
+      "name": "flat raster variance",
+      "pass": true
+    },
+    {
+      "name": "edge raster variance",
+      "pass": true
+    },
+    {
+      "name": "dark raster",
+      "pass": true
+    },
+    {
+      "name": "invalid raster",
+      "pass": true
+    },
+    {
+      "name": "confirmed observation fixture",
+      "pass": true
+    },
+    {
+      "name": "unconfirmed phase not evidence",
+      "pass": true
+    },
+    {
+      "name": "phase confirmation without evidence",
+      "pass": true
+    },
+    {
+      "name": "AI not evidence",
+      "pass": true
+    },
+    {
+      "name": "uninspected photo blocked",
+      "pass": true
+    },
+    {
+      "name": "privacy required",
+      "pass": true
+    },
+    {
+      "name": "consent required",
+      "pass": true
+    },
+    {
+      "name": "hidden claim rejected as observation",
+      "pass": true
+    },
+    {
+      "name": "hypothesis stays candidate",
+      "pass": true
+    },
+    {
+      "name": "hypothesis cannot self certify",
+      "pass": true
+    },
+    {
+      "name": "generative edit blocks evidence",
+      "pass": true
+    },
+    {
+      "name": "unknown phase allowed for non-evidence",
+      "pass": true
+    }
+  ]
+}
