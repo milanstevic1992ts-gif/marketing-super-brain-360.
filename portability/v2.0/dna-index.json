@@ -1,0 +1,524 @@
+{
+  "schema": 1,
+  "source_commit": "6b3a183e4f4497b6c77296263a511e0754f48635",
+  "source_tree": "4541576015d5e2303c11cb3b8de4f1b46e6b4a2f",
+  "file_count": 103,
+  "files": [
+    {
+      "path": ".gitignore",
+      "git_blob_sha1": "d403d67958ecc2906b5ae3adaafb3a58c17fb2ae",
+      "bytes": 144
+    },
+    {
+      "path": "README.md",
+      "git_blob_sha1": "017cbdda8b7195ac968a912f43fc9699191ddb0f",
+      "bytes": 537
+    },
+    {
+      "path": "ROADMAP.md",
+      "git_blob_sha1": "2e37fdf8b7ba97771b9983db0c0f3a2e5ab73d71",
+      "bytes": 1000
+    },
+    {
+      "path": "START_HERE.md",
+      "git_blob_sha1": "6c3b1be3b18847b885cc0eb906bb340568abd226",
+      "bytes": 862
+    },
+    {
+      "path": "architecture/memory.md",
+      "git_blob_sha1": "7b333593b80e48a2ec6c9401bbf852c089e850c6",
+      "bytes": 1106
+    },
+    {
+      "path": "content-factory/core.mjs",
+      "git_blob_sha1": "d975474155514156216c72d24117854fe23fdbf6",
+      "bytes": 1561
+    },
+    {
+      "path": "content-factory/core.test.mjs",
+      "git_blob_sha1": "c989ad7eb5410956d31af54b0666110fcbf9b7a0",
+      "bytes": 1637
+    },
+    {
+      "path": "content-factory/test-report.json",
+      "git_blob_sha1": "a308769c673326b07f82eed9bfb0c14d8007f0de",
+      "bytes": 982
+    },
+    {
+      "path": "conversion/core.mjs",
+      "git_blob_sha1": "3b12bd93bb30b87fd759a20ea6ec16b65820dee4",
+      "bytes": 1065
+    },
+    {
+      "path": "conversion/core.test.mjs",
+      "git_blob_sha1": "67928be73c32d95209918d5b0d609f8444bcbca6",
+      "bytes": 1107
+    },
+    {
+      "path": "conversion/test-report.json",
+      "git_blob_sha1": "4a17f23c320653a1bf4a46922c76891ee2673cb7",
+      "bytes": 1023
+    },
+    {
+      "path": "creative/v1.5/README.md",
+      "git_blob_sha1": "82dee55c83aac4cf512ef95e4cc4fba23b0e96a9",
+      "bytes": 2714
+    },
+    {
+      "path": "creative/v1.5/core.mjs",
+      "git_blob_sha1": "c7406b1898297dac9ab40558fc71ecf8beba5774",
+      "bytes": 2442
+    },
+    {
+      "path": "creative/v1.5/core.test.mjs",
+      "git_blob_sha1": "261dd12d1ceb7631ad60ebb4b20d847495cf217e",
+      "bytes": 2126
+    },
+    {
+      "path": "creative/v1.5/formats.json",
+      "git_blob_sha1": "4d363c312c75625e2a3699d8f4afd1056024210c",
+      "bytes": 725
+    },
+    {
+      "path": "creative/v1.5/styles.json",
+      "git_blob_sha1": "7606cf35d48f1ca27a73ee072d6ae954165282ce",
+      "bytes": 2826
+    },
+    {
+      "path": "creative/v1.5/test-report.json",
+      "git_blob_sha1": "95302ccd0bc1c1889655a93bb83a31f7724dbf0b",
+      "bytes": 1712
+    },
+    {
+      "path": "evolution/core.mjs",
+      "git_blob_sha1": "25d28f763757665280e775df6afbdce38bc6cf5c",
+      "bytes": 2416
+    },
+    {
+      "path": "evolution/core.test.mjs",
+      "git_blob_sha1": "4c0c68bbdd215aa8088b37cfb0faf9dd75f861e8",
+      "bytes": 2448
+    },
+    {
+      "path": "evolution/test-report.json",
+      "git_blob_sha1": "ab9fac2a4663da489e4e5b558a50e70cd580160d",
+      "bytes": 1643
+    },
+    {
+      "path": "governance/activation-v1.2.md",
+      "git_blob_sha1": "3086474d8d9bd281d6aa8ded53a915c8b406506c",
+      "bytes": 2576
+    },
+    {
+      "path": "governance/agent-portability-v1.3.md",
+      "git_blob_sha1": "089c66e99eb19ea7996cf4f907c380633d6264cb",
+      "bytes": 2774
+    },
+    {
+      "path": "governance/constitution.md",
+      "git_blob_sha1": "6f378cdc447d194bf6730227f901087a623b6bc3",
+      "bytes": 1374
+    },
+    {
+      "path": "governance/operational-activation-v1.9.md",
+      "git_blob_sha1": "03605d76ba33c93ac2c4c87df71436eef154bcb9",
+      "bytes": 3166
+    },
+    {
+      "path": "governance/operational-checkpoint-v1.1.md",
+      "git_blob_sha1": "a9dd01475f738fddea7d89b6f6a09387b701f6d6",
+      "bytes": 2225
+    },
+    {
+      "path": "learning/continuous-memory-v1.2.md",
+      "git_blob_sha1": "64fe1c6599211f365dceb37f6fa4e4dab423fa49",
+      "bytes": 2478
+    },
+    {
+      "path": "learning/lab-v0.3.md",
+      "git_blob_sha1": "8e9934b83d12514f551846e82db736bc76d67ee1",
+      "bytes": 2588
+    },
+    {
+      "path": "learning/protocol.md",
+      "git_blob_sha1": "99175cab969b2d334b0d38337c51c12e9cfaec82",
+      "bytes": 1252
+    },
+    {
+      "path": "manifest.json",
+      "git_blob_sha1": "9a53fa6148b3accd86495c80a2a9a276d27fbc76",
+      "bytes": 2561
+    },
+    {
+      "path": "memory-core/README.md",
+      "git_blob_sha1": "2ce59aa4f5c32231ebb7570f39938f32b58ce5a9",
+      "bytes": 1001
+    },
+    {
+      "path": "memory-core/core.mjs",
+      "git_blob_sha1": "cc1a90da5e0dfbe780c3f131f5a1743a34f00823",
+      "bytes": 5534
+    },
+    {
+      "path": "memory-core/drive-adapter.md",
+      "git_blob_sha1": "ccd196e4c6b8ec61e655c8a21a04b4cb90c8c724",
+      "bytes": 891
+    },
+    {
+      "path": "memory-core/index.csv",
+      "git_blob_sha1": "88a60e3b24493d64ec9a65c2d3ae1642634c2c06",
+      "bytes": 110
+    },
+    {
+      "path": "memory-core/learning-inbox.csv",
+      "git_blob_sha1": "30168dd7a4cdfb347a59ae4228629988235a0b69",
+      "bytes": 145
+    },
+    {
+      "path": "memory-core/migration-intake.md",
+      "git_blob_sha1": "e0a014beb766d3a9a55d868948bd437fa39fbfb3",
+      "bytes": 1852
+    },
+    {
+      "path": "memory-core/migration.md",
+      "git_blob_sha1": "547f3ae2bdc78cef40e4ba1b5a89b139f1c62a84",
+      "bytes": 704
+    },
+    {
+      "path": "memory-core/review-log.csv",
+      "git_blob_sha1": "72326afc93ebf439563b6efe978966630917ce94",
+      "bytes": 122
+    },
+    {
+      "path": "memory-core/test-report.json",
+      "git_blob_sha1": "06f88c6f96f39210b5c419fdfb9b0bb4e2e46d19",
+      "bytes": 1471
+    },
+    {
+      "path": "memory-core/test.mjs",
+      "git_blob_sha1": "3cdcf87ae191cc3a558aaf43c371795980605617",
+      "bytes": 4167
+    },
+    {
+      "path": "operations/backup.md",
+      "git_blob_sha1": "60e9f489a53b0933c579ff4256adae2be33ff883",
+      "bytes": 644
+    },
+    {
+      "path": "operations/content-factory-v0.9.md",
+      "git_blob_sha1": "4c9e4327f20877fc0297830d205a0da1328f4870",
+      "bytes": 1878
+    },
+    {
+      "path": "operations/content.md",
+      "git_blob_sha1": "34e904f18f9ff2d15850c98de260ed9f838725c3",
+      "bytes": 908
+    },
+    {
+      "path": "operations/conversion-intelligence-v1.0.md",
+      "git_blob_sha1": "cb84f52f110aa8dc3ee2c18e9d655a227e34928b",
+      "bytes": 3698
+    },
+    {
+      "path": "operations/editorial-design-system-v1.3.md",
+      "git_blob_sha1": "0e9bc5929a767608c602d2ebce8e0976e6d6ac82",
+      "bytes": 2734
+    },
+    {
+      "path": "operations/measurement.md",
+      "git_blob_sha1": "4c16e4ef29404b411b841c3ccdc6b7e5c3772102",
+      "bytes": 667
+    },
+    {
+      "path": "operations/meta-intelligence-v0.7.md",
+      "git_blob_sha1": "1b08465bcd07aff19704b837c757192a348d8766",
+      "bytes": 2928
+    },
+    {
+      "path": "operations/real-to-content-v1.3.md",
+      "git_blob_sha1": "3c37130c937dca1e9aa539db963a50a41d0b7829",
+      "bytes": 1916
+    },
+    {
+      "path": "operations/self-evolution-v1.1.md",
+      "git_blob_sha1": "d15bb9571e3ec5053b54b04358b507be576d6c13",
+      "bytes": 2577
+    },
+    {
+      "path": "operations/seo-wordpress-v0.6.md",
+      "git_blob_sha1": "09a1229215a3879bb359b3b6289bf2780182e72a",
+      "bytes": 3240
+    },
+    {
+      "path": "operations/visual-intelligence-v0.8.md",
+      "git_blob_sha1": "4f8257f19ec2f8c6da690a7a36467f07d0ef339c",
+      "bytes": 2642
+    },
+    {
+      "path": "photo/v1.6/README.md",
+      "git_blob_sha1": "8bad690a4b6e5f8c75a840af4c13a64726c8e393",
+      "bytes": 4677
+    },
+    {
+      "path": "photo/v1.6/adapter-test-report.json",
+      "git_blob_sha1": "a049c4bfb8339742dbd9ae6a40b2e6ad8d41bce6",
+      "bytes": 641
+    },
+    {
+      "path": "photo/v1.6/core.mjs",
+      "git_blob_sha1": "2f8a5a106d4319091580d860d4ac6632a7cd83cd",
+      "bytes": 3748
+    },
+    {
+      "path": "photo/v1.6/core.test.mjs",
+      "git_blob_sha1": "437a005221ab69af7b5955f9110fb9ad07780114",
+      "bytes": 3096
+    },
+    {
+      "path": "photo/v1.6/extract.py",
+      "git_blob_sha1": "52a2656b02cddf44679ea32f8f6595a09fd591ba",
+      "bytes": 1766
+    },
+    {
+      "path": "photo/v1.6/taxonomy.json",
+      "git_blob_sha1": "43109f926eec530dd32e3524d4e9423642b76b96",
+      "bytes": 973
+    },
+    {
+      "path": "photo/v1.6/test-report.json",
+      "git_blob_sha1": "c84a92d81a30911576c4b85aa05fdd12a735d9f1",
+      "bytes": 2248
+    },
+    {
+      "path": "photo/v1.6/test_extract.py",
+      "git_blob_sha1": "2b999fd82b8da2112bc3bae379835c15e8f1a721",
+      "bytes": 1989
+    },
+    {
+      "path": "production/v1.7/README.md",
+      "git_blob_sha1": "b4165a0777de07134cef131cd4c230d22c18dd81",
+      "bytes": 5265
+    },
+    {
+      "path": "production/v1.7/core.mjs",
+      "git_blob_sha1": "bb3493ea4de370fc844e16f425d941fdf8dff065",
+      "bytes": 5010
+    },
+    {
+      "path": "production/v1.7/core.test.mjs",
+      "git_blob_sha1": "a4a06197564255ec6e8dee5270a51e34301dd436",
+      "bytes": 4670
+    },
+    {
+      "path": "production/v1.7/integration-report.json",
+      "git_blob_sha1": "dd29d8e6a6a87477a81f8fc16d3a2a9678b763ca",
+      "bytes": 1915
+    },
+    {
+      "path": "production/v1.7/test-report.json",
+      "git_blob_sha1": "aec874845de90a24a7e965432539ff0604b269e1",
+      "bytes": 2429
+    },
+    {
+      "path": "prompts/master-system.md",
+      "git_blob_sha1": "5dc5ae9eb874d0d4270e12c29e6a26275df4ae12",
+      "bytes": 1083
+    },
+    {
+      "path": "research/competitor-intelligence-v0.5.md",
+      "git_blob_sha1": "6f93aa9d28feb36f3d0faf47e385715177d67327",
+      "bytes": 2474
+    },
+    {
+      "path": "research/competitor-rubric.json",
+      "git_blob_sha1": "3a850985cd247cdbfba9d9ca0a023175a33901fd",
+      "bytes": 855
+    },
+    {
+      "path": "research/engine-v0.4.md",
+      "git_blob_sha1": "fc70bb50a9fd329d9a9c283dc50750b53c7fcde3",
+      "bytes": 3309
+    },
+    {
+      "path": "research/pilots/2026-12-12-seo-baseline.md",
+      "git_blob_sha1": "3941bb72cf519f07dd6eaef334ad77418342a97a",
+      "bytes": 2527
+    },
+    {
+      "path": "research/topic-radar.json",
+      "git_blob_sha1": "4b21ebcd93ac81b95b0a08a5f72e0186f573bfd1",
+      "bytes": 1559
+    },
+    {
+      "path": "schemas/experiment.schema.json",
+      "git_blob_sha1": "d2883ae6a4daa20909a49657526a1316c9ebffc9",
+      "bytes": 1410
+    },
+    {
+      "path": "schemas/knowledge.schema.json",
+      "git_blob_sha1": "37bc868f96075014fcd0ca448cc3d500f1065d6f",
+      "bytes": 2582
+    },
+    {
+      "path": "templates/brand-card.md",
+      "git_blob_sha1": "57ff2434612b83c122f2c67b6a9417cafeca3fe6",
+      "bytes": 264
+    },
+    {
+      "path": "templates/campaign-register.md",
+      "git_blob_sha1": "cb7b6c12e6773f0499bbbfdf7eea518fe16f0c03",
+      "bytes": 574
+    },
+    {
+      "path": "templates/competitor-audit.md",
+      "git_blob_sha1": "eff9549829e2441378dd3bb923664845832f79fe",
+      "bytes": 738
+    },
+    {
+      "path": "templates/conversion-register.md",
+      "git_blob_sha1": "f0679c21686e0f9ed38b52843bfc9d5af71c8fe4",
+      "bytes": 811
+    },
+    {
+      "path": "templates/creative-production-record.md",
+      "git_blob_sha1": "600fadfd7b2f891968b953fb95b4a45d7bad98d7",
+      "bytes": 717
+    },
+    {
+      "path": "templates/evolution-proposal.md",
+      "git_blob_sha1": "33439a6670466a0ac8ca9ea0f72823ddb33443be",
+      "bytes": 745
+    },
+    {
+      "path": "templates/experiment.md",
+      "git_blob_sha1": "7f43154def15fda3f7a80318c9b7d0ac73694a95",
+      "bytes": 199
+    },
+    {
+      "path": "templates/meta-content-pack.md",
+      "git_blob_sha1": "6195a8404d3526093a9eeaa90ebc1bcd9f037366",
+      "bytes": 672
+    },
+    {
+      "path": "templates/photo-observation.md",
+      "git_blob_sha1": "ea1b0ca7811f6ba034d8410dd208376f09a2c057",
+      "bytes": 814
+    },
+    {
+      "path": "templates/production-job.md",
+      "git_blob_sha1": "af0a5bfdd51c6abb2e74b54b78bbdd9cf4eab172",
+      "bytes": 754
+    },
+    {
+      "path": "templates/project-intake.md",
+      "git_blob_sha1": "37b0851d26a2f6df84822add86571d6d2d57aec3",
+      "bytes": 632
+    },
+    {
+      "path": "templates/research-report.md",
+      "git_blob_sha1": "0f5e16474805f9b6f3ae7f5d0659bc1833d0b89e",
+      "bytes": 585
+    },
+    {
+      "path": "templates/seo-article-brief.md",
+      "git_blob_sha1": "2b34d8c47884598b95380fbc8ac2e109d1bca2bf",
+      "bytes": 797
+    },
+    {
+      "path": "templates/session-report.md",
+      "git_blob_sha1": "e26d84aa0483e78d959db4310e55f727bf8a472d",
+      "bytes": 379
+    },
+    {
+      "path": "templates/visual-brief.md",
+      "git_blob_sha1": "48dcd4f6a07c37580c117bb75b9ace12c3a0e80a",
+      "bytes": 514
+    },
+    {
+      "path": "templates/visual-format-spec.json",
+      "git_blob_sha1": "4fe669d4102e67a817b34e9dfe48373035b42d7a",
+      "bytes": 758
+    },
+    {
+      "path": "tests/acceptance.md",
+      "git_blob_sha1": "702fcd99b459338fa2b3a925edde1e28d4c8134a",
+      "bytes": 734
+    },
+    {
+      "path": "tests/activation-audit-v1.2.md",
+      "git_blob_sha1": "d0ef037993ebc7b27e23e02796a807b7c598c258",
+      "bytes": 891
+    },
+    {
+      "path": "tests/evolution-gates.md",
+      "git_blob_sha1": "f0204ebaa2017ddabc32f3f05cbfc24157afa96d",
+      "bytes": 483
+    },
+    {
+      "path": "tests/meta-gates.md",
+      "git_blob_sha1": "fef2d89539e5e92c5063892650554d28141d9d83",
+      "bytes": 704
+    },
+    {
+      "path": "tests/seo-wordpress-gates.md",
+      "git_blob_sha1": "4990bfacab24737dc0a8558453862ec2ba034218",
+      "bytes": 676
+    },
+    {
+      "path": "tests/visual-gates.md",
+      "git_blob_sha1": "3b0e3c7a500bf8651155186131031dab0eb10197",
+      "bytes": 451
+    },
+    {
+      "path": "wordpress-design/v1.4/README.md",
+      "git_blob_sha1": "9e47b9e2001f1b369016ee9e2c8b259e85812c46",
+      "bytes": 3216
+    },
+    {
+      "path": "wordpress-design/v1.4/design.css",
+      "git_blob_sha1": "55e1c5486c1920fa4d83bf428f68d084d094216f",
+      "bytes": 3643
+    },
+    {
+      "path": "wordpress-design/v1.4/examples.json",
+      "git_blob_sha1": "ae80639aa15228be17e742f720c828344fe35d1c",
+      "bytes": 3636
+    },
+    {
+      "path": "wordpress-design/v1.4/previews/article.html",
+      "git_blob_sha1": "04ce058a14e39bb04b508dc53a185e7ce08b0b75",
+      "bytes": 5769
+    },
+    {
+      "path": "wordpress-design/v1.4/previews/landing.html",
+      "git_blob_sha1": "21d49f43c47e4edd3127722ee13fff9f70c8ac3f",
+      "bytes": 5209
+    },
+    {
+      "path": "wordpress-design/v1.4/previews/project.html",
+      "git_blob_sha1": "4f3d4068a5e6ec53e4224a1f79a36c0b652c186a",
+      "bytes": 5226
+    },
+    {
+      "path": "wordpress-design/v1.4/previews/service.html",
+      "git_blob_sha1": "6995e8918bad0a862377ca1c9a8c7a0c94c8e168",
+      "bytes": 5283
+    },
+    {
+      "path": "wordpress-design/v1.4/render.mjs",
+      "git_blob_sha1": "4c3b7956534686f6f1ad9fc353317d94b8c846ba",
+      "bytes": 4999
+    },
+    {
+      "path": "wordpress-design/v1.4/render.test.mjs",
+      "git_blob_sha1": "490b3ff397f240a3c53a5fe28177d77253b12240",
+      "bytes": 2792
+    },
+    {
+      "path": "wordpress-design/v1.4/test-report.json",
+      "git_blob_sha1": "e8c97f8716f70614de71dac48fcb4fb074e0c8be",
+      "bytes": 1768
+    }
+  ],
+  "scope": "tracked GitHub tree; index only, not archived source bytes"
+}
