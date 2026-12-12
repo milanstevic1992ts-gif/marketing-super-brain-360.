@@ -1,6 +1,6 @@
 {
   "name": "Marketing Super Brain 360",
-  "version": "1.9.0",
+  "version": "2.1.0",
   "status": "agent_handoff_ready",
   "runtime": "dot_activation_not_confirmed",
   "operational_memory": "Google Drive",
@@ -30,7 +30,7 @@
   "real_to_content": "operations/real-to-content-v1.3.md",
   "continuous_memory": "learning/continuous-memory-v1.2.md",
   "agent_portability": "governance/agent-portability-v1.3.md",
-  "portability_acceptance": "pending_fresh_agent_restore_test",
+  "portability_acceptance": "private_snapshot_created_pinned_dna_index_fresh_agent_test_pending",
   "wordpress_design_library": "wordpress-design/v1.4/README.md",
   "wordpress_design_report": "wordpress-design/v1.4/test-report.json",
   "wordpress_design_acceptance": "candidate_library_synthetic_pass_live_preview_pending",
@@ -48,5 +48,10 @@
   "production_integration_report": "production/v1.7/integration-report.json",
   "production_acceptance": "synthetic_planner_and_module_fixture_pass_real_media_pilot_current_chat_review_pending",
   "real_media_pilot": "private_package_and_learning_record_readback_verified",
-  "operational_activation": "governance/operational-activation-v1.9.md"
+  "operational_activation": "governance/operational-activation-v1.9.md",
+  "portability_index": "portability/v2.0/dna-index.json",
+  "editorial_library": "editorial/v2.1/README.md",
+  "editorial_unit_report": "editorial/v2.1/test-report.json",
+  "editorial_acceptance": "owner_concept_direction_approved_candidate_renderer_synthetic_pass_live_preview_pending",
+  "brand_reference": "retrieve S21 approved editorial reference from authorized private brand folder"
 }
