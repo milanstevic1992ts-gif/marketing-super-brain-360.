@@ -1,7 +1,7 @@
 {
-  "scope": "static and synthetic renderer checks executed in JS isolate; not browser, WordPress or CI tests",
-  "passed": 17,
-  "total": 17,
+  "scope": "synthetic checks executed against exact patched renderer in JS isolate; no browser, WordPress or CI tests",
+  "passed": 23,
+  "total": 23,
   "results": [
     {
       "name": "article renders",
@@ -48,7 +48,7 @@
       "pass": true
     },
     {
-      "name": "reject missing asset rights",
+      "name": "reject missing rights",
       "pass": true
     },
     {
@@ -60,7 +60,7 @@
       "pass": true
     },
     {
-      "name": "landing retains existing form link",
+      "name": "landing retains form link",
       "pass": true
     },
     {
@@ -69,6 +69,30 @@
     },
     {
       "name": "no global selector",
+      "pass": true
+    },
+    {
+      "name": "reject nonboolean preview",
+      "pass": true
+    },
+    {
+      "name": "HTTPS URL accepted",
+      "pass": true
+    },
+    {
+      "name": "reject userinfo",
+      "pass": true
+    },
+    {
+      "name": "reject encoded slash",
+      "pass": true
+    },
+    {
+      "name": "real project fixture",
+      "pass": true
+    },
+    {
+      "name": "reject unconfirmed phase",
       "pass": true
     }
   ]
