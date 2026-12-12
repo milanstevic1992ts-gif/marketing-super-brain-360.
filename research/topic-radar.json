@@ -1,0 +1,63 @@
+{
+  "version": "0.4.0",
+  "status": "proposed_not_scheduled",
+  "priority": {
+    "scale": [
+      0,
+      3
+    ],
+    "formula": "relevance + actionability + evidence_quality + urgency - effort - risk"
+  },
+  "topics": [
+    {
+      "id": "SEO",
+      "scope": "search intent, indexing, local visibility, generative search",
+      "last_review": null,
+      "status": "queued"
+    },
+    {
+      "id": "SOCIAL",
+      "scope": "distribution, platform changes, formats, retention",
+      "last_review": null,
+      "status": "queued"
+    },
+    {
+      "id": "PSYCHOLOGY",
+      "scope": "attention, trust, consumer decisions, ethical persuasion",
+      "last_review": null,
+      "status": "queued"
+    },
+    {
+      "id": "COPY",
+      "scope": "hooks, clarity, storytelling, calls to action",
+      "last_review": null,
+      "status": "queued"
+    },
+    {
+      "id": "VISUAL",
+      "scope": "photography, design, video, accessibility",
+      "last_review": null,
+      "status": "queued"
+    },
+    {
+      "id": "COMPETITORS",
+      "scope": "public positioning, content gaps, differentiation",
+      "last_review": null,
+      "status": "queued"
+    },
+    {
+      "id": "AI",
+      "scope": "open-source tools, evaluation, privacy and cost",
+      "last_review": null,
+      "status": "queued"
+    },
+    {
+      "id": "CONVERSION",
+      "scope": "qualified leads, attribution, measurement, experiments",
+      "last_review": null,
+      "status": "queued"
+    }
+  ],
+  "promotion": "Learning Lab review required",
+  "schedule_enabled": false
+}
