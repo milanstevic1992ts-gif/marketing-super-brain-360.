@@ -1,0 +1,95 @@
+{
+  "scope": "synthetic metadata, resize planning and declared provenance checks executed in JS isolate; no actual image generation, pixel inspection, publication or CI",
+  "passed": 22,
+  "total": 22,
+  "results": [
+    {
+      "name": "native crop",
+      "pass": true
+    },
+    {
+      "name": "crop forces upscale",
+      "pass": true
+    },
+    {
+      "name": "exact dimensions",
+      "pass": true
+    },
+    {
+      "name": "invalid dimensions",
+      "pass": true
+    },
+    {
+      "name": "white/black contrast",
+      "pass": true
+    },
+    {
+      "name": "same color",
+      "pass": true
+    },
+    {
+      "name": "valid evidence fixture",
+      "pass": true
+    },
+    {
+      "name": "unlicensed",
+      "pass": true
+    },
+    {
+      "name": "privacy unchecked",
+      "pass": true
+    },
+    {
+      "name": "unlabeled upscale",
+      "pass": true
+    },
+    {
+      "name": "upscale disclosed",
+      "pass": true
+    },
+    {
+      "name": "AI cannot prove work",
+      "pass": true
+    },
+    {
+      "name": "AI creative allowed",
+      "pass": true
+    },
+    {
+      "name": "AI disclosure required",
+      "pass": true
+    },
+    {
+      "name": "generative edit blocks evidence",
+      "pass": true
+    },
+    {
+      "name": "missing source",
+      "pass": true
+    },
+    {
+      "name": "unconfirmed source",
+      "pass": true
+    },
+    {
+      "name": "unreviewed design",
+      "pass": true
+    },
+    {
+      "name": "low contrast",
+      "pass": true
+    },
+    {
+      "name": "unknown resolution",
+      "pass": true
+    },
+    {
+      "name": "vector not evidence",
+      "pass": true
+    },
+    {
+      "name": "vector graphic eligible",
+      "pass": true
+    }
+  ]
+}
