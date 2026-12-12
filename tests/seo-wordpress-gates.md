@@ -1,0 +1,3 @@
+# SEO & WordPress gates
+W01 site identity and read access verified; W02 paginated inventory and nearest intent check; W03 technical and editorial sources; W04 create draft only; W05 verify saved ID, status, content and links; W06 provider metadata readback and warnings resolved; W07 actual authorized image and mobile/desktop preview; W08 approval and controlled publication; W09 public URL/readback and indexation separate; W10 real metrics and reviewed learning.
+Each pilot records passed, failed, blocked or not run with concrete evidence in restricted storage. A saved draft does not mean W06–W10 passed. No test report with site-private details belongs in public Git.
