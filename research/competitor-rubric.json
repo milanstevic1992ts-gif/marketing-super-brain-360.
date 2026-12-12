@@ -1,0 +1,38 @@
+{
+  "version": "0.5.0",
+  "status": "protocol_not_activated",
+  "sample_types": [
+    "direct",
+    "marketplace",
+    "cross_industry"
+  ],
+  "access_status": [
+    "full",
+    "snippet",
+    "unavailable"
+  ],
+  "dimensions": [
+    "positioning",
+    "offer_clarity",
+    "price_context",
+    "proof_of_work",
+    "trust_signals",
+    "contact_cta",
+    "helpful_content",
+    "accessibility"
+  ],
+  "scale": {
+    "0": "confirmed absent in inspected scope",
+    "1": "present limited",
+    "2": "clear",
+    "3": "clear with evidence",
+    "null": "unknown or not applicable"
+  },
+  "rules": [
+    "no score on uninspected dimensions",
+    "no aggregate ranking across incomparable samples",
+    "self-reported claims are not independently validated",
+    "no private data in public exports"
+  ],
+  "review": "Learning Lab candidate review required"
+}
