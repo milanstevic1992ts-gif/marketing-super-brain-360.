@@ -1,6 +1,6 @@
 {
   "name": "Marketing Super Brain 360",
-  "version": "1.5.0",
+  "version": "1.6.0",
   "status": "supervised_handoff_ready",
   "runtime": "dot_activation_not_confirmed",
   "operational_memory": "Google Drive",
@@ -38,5 +38,9 @@
   "creative_styles": "creative/v1.5/styles.json",
   "creative_formats": "creative/v1.5/formats.json",
   "creative_unit_report": "creative/v1.5/test-report.json",
-  "creative_acceptance": "candidate_library_synthetic_pass_image_generation_and_pixel_review_pending"
+  "creative_acceptance": "candidate_library_synthetic_pass_image_generation_and_pixel_review_pending",
+  "photo_library": "photo/v1.6/README.md",
+  "photo_unit_report": "photo/v1.6/test-report.json",
+  "photo_adapter_report": "photo/v1.6/adapter-test-report.json",
+  "photo_acceptance": "reference_checks_and_local_raster_fixtures_pass_live_vision_and_drive_pending"
 }
