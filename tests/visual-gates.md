@@ -1,0 +1,2 @@
+# Visual gates
+V01 brand and mandate; V02 source facts; V03 asset provenance and consent; V04 dimensions and numbering; V05 contrast and text bounds; V06 inspect all slides at phone size; V07 alt text/caption or subtitles; V08 genuine approved logo and CTA; V09 provider preview and approval; V10 metric readback and Learning Lab review. Record actual passes, failures, blocked or not run. Do not equate rendered prototypes with publishing readiness.
