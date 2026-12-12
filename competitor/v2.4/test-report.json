@@ -1,0 +1,99 @@
+{
+  "scope": "synthetic checks executed in JS isolate; no live crawling, market performance, visual or independent review",
+  "passed": 23,
+  "total": 23,
+  "results": [
+    {
+      "name": "valid observation",
+      "pass": true
+    },
+    {
+      "name": "unavailable not absent",
+      "pass": true
+    },
+    {
+      "name": "unavailable unknown",
+      "pass": true
+    },
+    {
+      "name": "unknown cannot score zero",
+      "pass": true
+    },
+    {
+      "name": "absence needs scope",
+      "pass": true
+    },
+    {
+      "name": "absence scoped",
+      "pass": true
+    },
+    {
+      "name": "snippet not full score",
+      "pass": true
+    },
+    {
+      "name": "snippet limited",
+      "pass": true
+    },
+    {
+      "name": "public claim not verified",
+      "pass": true
+    },
+    {
+      "name": "changed evidence candidate",
+      "pass": true
+    },
+    {
+      "name": "no change",
+      "pass": true
+    },
+    {
+      "name": "different scopes incomparable",
+      "pass": true
+    },
+    {
+      "name": "snippet change unknown",
+      "pass": true
+    },
+    {
+      "name": "invalid date order",
+      "pass": true
+    },
+    {
+      "name": "valid candidate",
+      "pass": true
+    },
+    {
+      "name": "own review required",
+      "pass": true
+    },
+    {
+      "name": "intent gate",
+      "pass": true
+    },
+    {
+      "name": "scope gate",
+      "pass": true
+    },
+    {
+      "name": "originality gate",
+      "pass": true
+    },
+    {
+      "name": "no copying",
+      "pass": true
+    },
+    {
+      "name": "no market generalization",
+      "pass": true
+    },
+    {
+      "name": "no competitor performance guess",
+      "pass": true
+    },
+    {
+      "name": "no automatic publication",
+      "pass": true
+    }
+  ]
+}
