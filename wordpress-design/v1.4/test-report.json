@@ -1,0 +1,75 @@
+{
+  "scope": "static and synthetic renderer checks executed in JS isolate; not browser, WordPress or CI tests",
+  "passed": 17,
+  "total": 17,
+  "results": [
+    {
+      "name": "article renders",
+      "pass": true
+    },
+    {
+      "name": "service renders",
+      "pass": true
+    },
+    {
+      "name": "project renders",
+      "pass": true
+    },
+    {
+      "name": "landing renders",
+      "pass": true
+    },
+    {
+      "name": "escape injected HTML",
+      "pass": true
+    },
+    {
+      "name": "reject JS URL",
+      "pass": true
+    },
+    {
+      "name": "reject protocol relative",
+      "pass": true
+    },
+    {
+      "name": "reject backslash",
+      "pass": true
+    },
+    {
+      "name": "reject missing section",
+      "pass": true
+    },
+    {
+      "name": "reject fabricated project",
+      "pass": true
+    },
+    {
+      "name": "reject synthetic project",
+      "pass": true
+    },
+    {
+      "name": "reject missing asset rights",
+      "pass": true
+    },
+    {
+      "name": "reject invalid instance",
+      "pass": true
+    },
+    {
+      "name": "index anchors match",
+      "pass": true
+    },
+    {
+      "name": "landing retains existing form link",
+      "pass": true
+    },
+    {
+      "name": "preview label",
+      "pass": true
+    },
+    {
+      "name": "no global selector",
+      "pass": true
+    }
+  ]
+}
