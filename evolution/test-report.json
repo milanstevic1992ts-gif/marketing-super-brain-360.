@@ -1,0 +1,95 @@
+{
+  "scope": "synthetic checks executed in JS isolate; no CI, runtime or live approval claimed",
+  "passed": 22,
+  "total": 22,
+  "results": [
+    {
+      "name": "valid reviewed promotion",
+      "pass": true
+    },
+    {
+      "name": "protected constitution",
+      "pass": true
+    },
+    {
+      "name": "protected permissions",
+      "pass": true
+    },
+    {
+      "name": "protected automation",
+      "pass": true
+    },
+    {
+      "name": "missing rollback",
+      "pass": true
+    },
+    {
+      "name": "missing regression plan",
+      "pass": true
+    },
+    {
+      "name": "stale revision",
+      "pass": true
+    },
+    {
+      "name": "same reviewer",
+      "pass": true
+    },
+    {
+      "name": "no independent confirmation",
+      "pass": true
+    },
+    {
+      "name": "unauthorized review",
+      "pass": true
+    },
+    {
+      "name": "strategy requires owner",
+      "pass": true
+    },
+    {
+      "name": "medium risk owner gate",
+      "pass": true
+    },
+    {
+      "name": "missing evidence",
+      "pass": true
+    },
+    {
+      "name": "small sample",
+      "pass": true
+    },
+    {
+      "name": "different metric",
+      "pass": true
+    },
+    {
+      "name": "conflict unresolved",
+      "pass": true
+    },
+    {
+      "name": "not comparable",
+      "pass": true
+    },
+    {
+      "name": "regression",
+      "pass": true
+    },
+    {
+      "name": "safety failure",
+      "pass": true
+    },
+    {
+      "name": "approval absent",
+      "pass": true
+    },
+    {
+      "name": "original unchanged",
+      "pass": true
+    },
+    {
+      "name": "priority ordering",
+      "pass": true
+    }
+  ]
+}
