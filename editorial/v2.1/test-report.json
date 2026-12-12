@@ -1,0 +1,63 @@
+{
+  "scope": "synthetic checks executed against exact authored renderer; no WordPress/browser test",
+  "passed": 14,
+  "total": 14,
+  "results": [
+    {
+      "name": "preview output",
+      "pass": true
+    },
+    {
+      "name": "three sections",
+      "pass": true
+    },
+    {
+      "name": "mid CTA after first section",
+      "pass": true
+    },
+    {
+      "name": "final CTA after related",
+      "pass": true
+    },
+    {
+      "name": "no early commercial CTA",
+      "pass": true
+    },
+    {
+      "name": "no unreviewed mid CTA",
+      "pass": true
+    },
+    {
+      "name": "unsafe URL blocked",
+      "pass": true
+    },
+    {
+      "name": "preview cannot become release without review",
+      "pass": true
+    },
+    {
+      "name": "HTML escaped",
+      "pass": true
+    },
+    {
+      "name": "duplicate CTA blocked",
+      "pass": true
+    },
+    {
+      "name": "intent research",
+      "pass": true
+    },
+    {
+      "name": "avoid duplicate article",
+      "pass": true
+    },
+    {
+      "name": "no evidence no new draft",
+      "pass": true
+    },
+    {
+      "name": "unknown demand preserved",
+      "pass": true
+    }
+  ]
+}
