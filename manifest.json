@@ -1,7 +1,7 @@
 {
   "name": "Marketing Super Brain 360",
-  "version": "1.7.0",
-  "status": "supervised_handoff_ready",
+  "version": "1.9.0",
+  "status": "agent_handoff_ready",
   "runtime": "dot_activation_not_confirmed",
   "operational_memory": "Google Drive",
   "version_control": "GitHub",
@@ -16,7 +16,7 @@
   "delivery_checkpoint": "governance/operational-checkpoint-v1.1.md",
   "evolution_module": "evolution/core.mjs",
   "evolution_unit_report": "evolution/test-report.json",
-  "operational_acceptance": "partial_current_chat_readback_only",
+  "operational_acceptance": "handoff_prepared_dot_receipt_and_scheduled_execution_pending",
   "activation_protocol": "governance/activation-v1.2.md",
   "activation_audit": "tests/activation-audit-v1.2.md",
   "synthetic_reports": {
@@ -46,5 +46,7 @@
   "production_library": "production/v1.7/README.md",
   "production_unit_report": "production/v1.7/test-report.json",
   "production_integration_report": "production/v1.7/integration-report.json",
-  "production_acceptance": "synthetic_planner_and_module_fixture_pass_real_project_pending"
+  "production_acceptance": "synthetic_planner_and_module_fixture_pass_real_media_pilot_current_chat_review_pending",
+  "real_media_pilot": "private_package_and_learning_record_readback_verified",
+  "operational_activation": "governance/operational-activation-v1.9.md"
 }
