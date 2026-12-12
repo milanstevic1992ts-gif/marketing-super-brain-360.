@@ -1,0 +1,14 @@
+{
+  "name": "Marketing Super Brain 360",
+  "version": "0.1.0",
+  "status": "foundation",
+  "runtime": "not_activated",
+  "operational_memory": "Google Drive",
+  "version_control": "GitHub",
+  "public_safe_only": true,
+  "schemas": [
+    "schemas/knowledge.schema.json",
+    "schemas/experiment.schema.json"
+  ],
+  "gates": "tests/acceptance.md"
+}

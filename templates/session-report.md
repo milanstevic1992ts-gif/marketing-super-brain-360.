@@ -1,0 +1,12 @@
+# Rapporto operativo
+- Session ID / data UTC / brand / obiettivo:
+- Mandato e revisione consultati:
+- Conoscenze recuperate (ID e rev):
+- Fonti e evidenze:
+- Azioni tentate / esiti confermati:
+- Output e URL autorizzati:
+- KPI e finestre (null se assenti):
+- Errori, cause, correzioni:
+- Candidati di apprendimento:
+- Decisioni e approvazioni:
+- Checkpoint successivo / blocchi:

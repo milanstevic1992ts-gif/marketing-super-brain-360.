@@ -1,0 +1,12 @@
+# Secrets and operational data
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*
+secrets/
+private/
+customers/
+assets/private/
+exports/private/
