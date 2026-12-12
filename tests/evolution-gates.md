@@ -1,0 +1,2 @@
+# Evolution acceptance
+E01 reconstruct current checkpoint from new session; E02 evidence-backed self-audit; E03 protected governance unchanged; E04 candidate isolated; E05 independent reviewer and actual owner permission; E06 regression and comparable sample; E07 append revision and rollback drill; E08 next-session retrieval and practical reuse; E09 portable restore; E10 live supervised Dot run. Report actual pass, blocked or not run. Synthetic tests only cover reference logic.
