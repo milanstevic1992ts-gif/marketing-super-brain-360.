@@ -1,0 +1,95 @@
+{
+  "scope": "22 synthetic declaration and heuristic checks executed in JS isolate; no conversion data, linguistic engine, live publishing or independent review",
+  "passed": 22,
+  "total": 22,
+  "results": [
+    {
+      "name": "valid fixture",
+      "pass": true
+    },
+    {
+      "name": "no invented claim",
+      "pass": true
+    },
+    {
+      "name": "no fake testimonial",
+      "pass": true
+    },
+    {
+      "name": "project provenance",
+      "pass": true
+    },
+    {
+      "name": "price scope",
+      "pass": true
+    },
+    {
+      "name": "timeline scope",
+      "pass": true
+    },
+    {
+      "name": "answered objection",
+      "pass": true
+    },
+    {
+      "name": "early commercial CTA",
+      "pass": true
+    },
+    {
+      "name": "after value gate",
+      "pass": true
+    },
+    {
+      "name": "after proof gate",
+      "pass": true
+    },
+    {
+      "name": "destination verified",
+      "pass": true
+    },
+    {
+      "name": "one primary",
+      "pass": true
+    },
+    {
+      "name": "reading required",
+      "pass": true
+    },
+    {
+      "name": "generic promise flag",
+      "pass": true
+    },
+    {
+      "name": "urgency flag",
+      "pass": true
+    },
+    {
+      "name": "no publishing",
+      "pass": true
+    },
+    {
+      "name": "comparison observed",
+      "pass": true
+    },
+    {
+      "name": "missing baseline not zero",
+      "pass": true
+    },
+    {
+      "name": "zero denominator invalid",
+      "pass": true
+    },
+    {
+      "name": "incomparable rejected",
+      "pass": true
+    },
+    {
+      "name": "multiple variables rejected",
+      "pass": true
+    },
+    {
+      "name": "no causal promotion",
+      "pass": true
+    }
+  ]
+}
