@@ -1,0 +1,16 @@
+# SEO & WordPress Intelligence v0.6
+Status: supervised editorial workflow. No automatic publishing, scheduling or account changes.
+## Inventory and intent mapping
+Resolve the exact site and authorized scope. List posts and pages with pagination across publish/draft/pending/future/private (where authorized); preserve IDs, URLs, titles, slugs, modified dates and status in restricted storage. Inspect the nearest matching content. Map each primary intent to an existing preferred destination; detect title/slug duplicates and potential overlap, distinguish service pages, guides, quizzes and transactional pages. Similar titles are signals, not proof of cannibalization. Use real Search Console data before diagnosing rankings. Prefer improving a relevant draft/page instead of creating duplicates. Never delete, redirect, canonicalize or merge without explicit review and approval.
+## Editorial cycle
+Choose an actionable reader question and brand-local relevance; record objective and source evidence. Use original practitioner detail, verified facts and authentic authorized visuals. No invented works, reviews, credentials, prices, guarantees or local search volumes. Link to primary technical sources and existing relevant public destinations with descriptive anchors. Explain limitations and refer high-risk technical diagnoses to qualified professionals. Use readable headings, mobile-friendly blocks, meaningful alt text and a clear CTA. No arbitrary word count, keyword stuffing or mass location pages.
+## Draft gate
+Confirm site and slug uniqueness plus intent check. Create only draft; disable automatic social and subscriber email where supported. Save returned ID immediately. Read back title, slug, body, status, links, media and metadata; check provider warnings. If create times out, search exact slug and status before retry. Do not retry blindly. Record unknowns and omissions. Site-specific SEO fields may differ from standard fields; discover registered writable fields and read back actual values. An excerpt is not proof of a saved meta description. Check mobile preview and actual photos before publication. Do not claim indexing, ranking or conversion on draft creation.
+## Publish gate
+Require actual authorization, approved editorial version, verified SEO metadata, image rights, internal link checks, preview and publication side-effect settings. Read back current revision before write, abort if changed. Verify publish status, canonical URL and public access afterward. Separate indexation checks from publishing. Do not alter unrelated existing pages or automatic email/social settings site-wide.
+## Measure and learn
+Record baseline and post-publication windows with query, impressions, clicks, CTR, device and page from Search Console when connected; use analytics and independently attributed qualified leads for business outcomes. Treat missing as null and separate organic and paid. Propose learning candidates only after evidence; review through Learning Lab.
+## Public references
+https://developers.google.com/search/docs/fundamentals/creating-helpful-content
+https://developers.google.com/search/docs/crawling-indexing/links-crawlable
+https://developers.google.com/search/docs/essentials/spam-policies
