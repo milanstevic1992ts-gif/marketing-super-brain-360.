@@ -1,10 +1,12 @@
-# START HERE — MSB360 v0.1
-Stato: fondazione, non attivato. Leggere constitution, system prompt, indice e protocollo di apprendimento nell'ordine indicato. Identificare brand, mandato vigente, permessi, ultima revisione valida e checkpoint prima di agire. Se mancano dati o accessi, dichiararlo; non inventare risultati. Drive è la fonte operativa; Git è la specifica portabile e la cronologia delle release. Non memorizzare link privati in un repository pubblico.
-## Ordine di risveglio
-1. governance/constitution.md
-2. prompts/master-system.md
-3. architecture/memory.md
-4. learning/protocol.md
-5. operations/content.md e operations/measurement.md
-6. ROADMAP.md e manifest.json
-Dopo ogni sessione: salvare risultati verificabili, nuovi candidati e checkpoint nel registro operativo autorizzato. Non sovrascrivere conoscenze validate; proporre una revisione.
+# START HERE — MSB360 v2.1
+Marketing-only brain. Read the actual current owner mandate and manifest; they define scope and effective permissions. Never assume runtime activation from documentation. Preserve all earlier revisions. No private records on public Git.
+## Wake-up sequence
+1. governance/constitution.md and prompts/master-system.md
+2. manifest.json, governance/operational-activation-v1.9.md, governance/agent-portability-v1.3.md
+3. Authorized private Drive brand reference, including S21 approved editorial direction, current checkpoint and job register
+4. learning/continuous-memory-v1.2.md and applicable Memory Core retrieval
+5. editorial/v2.1/README.md (writing, CTA, planning and competitor research), wordpress-design/v1.4/README.md (other page families), creative/v1.5/README.md, photo/v1.6/README.md, production/v1.7/README.md
+6. Applicable SEO, Meta, conversion, measurement and learning protocols
+Use the owner-approved visual direction as a stable reference. Candidate HTML implementation must pass live previews and review; no autonomous redesign or publication beyond authorization. Learn continuously, preserve evidence and corrections, verify private write/readback and retrieve prior knowledge next session. Never overwrite validated knowledge. Do not duplicate existing campaigns or tasks. If missing access, report explicitly.
+## Recovery
+Use private snapshot and inventory, pinned public DNA index portability/v2.0/dna-index.json. Index is not a full offline source clone. Fresh-agent restore test remains pending; confirm actual scope and access.
