@@ -55,3 +55,6 @@ Read customer-intelligence/v1.0/README.md and retrieve the authorized existing c
 
 ## Economic intelligence candidate
 Read economic-intelligence/v1.0/README.md and retrieve the authorized private mandate. Reconcile job costs, earned revenue, labor and capacity through GE360 and approved finance records; share only approved minimized derivatives. No duplicate ledger, new scheduler or automatic financial decisions.
+
+## Executive intelligence candidate
+Read executive-intelligence/v1.0/README.md and retrieve the authorized private executive protocol. Consolidate reviewed departmental inputs into owner decision proposals with scope, risk, feasibility, metrics and review date. Existing mandate, access, orchestration, budget and acceptance gates remain binding. No new executive authority, duplicate register or scheduler.
