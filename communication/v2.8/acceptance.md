@@ -1,0 +1,2 @@
+# Acceptance v2.8
+Synthetic checks: test-report.json. Pending: real auth and per-agent permissions, persistent transactional journal/outbox, atomic duplicate and out-of-order delivery tests under concurrency, access revocation and stale job recovery, actual cross-agent checkpoint readback, crash and replay recovery, Paperclip adapter and Dot capability confirmation, independent review and next-session learning. No live agent communication or activation claimed. Existing v2.5–v2.7 gates apply.

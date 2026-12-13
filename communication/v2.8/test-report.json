@@ -1,0 +1,171 @@
+{
+  "scope": "synthetic pure functions executed in JavaScript isolate; no live transport",
+  "passed": 41,
+  "total": 41,
+  "results": [
+    {
+      "name": "initial scope",
+      "pass": true
+    },
+    {
+      "name": "handoff offered",
+      "pass": true
+    },
+    {
+      "name": "acknowledgement",
+      "pass": true
+    },
+    {
+      "name": "progress checkpoint",
+      "pass": true
+    },
+    {
+      "name": "result",
+      "pass": true
+    },
+    {
+      "name": "receipt closes conversation only",
+      "pass": true
+    },
+    {
+      "name": "duplicate idempotent",
+      "pass": true
+    },
+    {
+      "name": "modified replay rejected",
+      "pass": true
+    },
+    {
+      "name": "unauthenticated",
+      "pass": true
+    },
+    {
+      "name": "unauthorized",
+      "pass": true
+    },
+    {
+      "name": "sender spoof",
+      "pass": true
+    },
+    {
+      "name": "brand scope",
+      "pass": true
+    },
+    {
+      "name": "campaign scope",
+      "pass": true
+    },
+    {
+      "name": "wrong recipient",
+      "pass": true
+    },
+    {
+      "name": "wrong job",
+      "pass": true
+    },
+    {
+      "name": "source revision",
+      "pass": true
+    },
+    {
+      "name": "strategy revision",
+      "pass": true
+    },
+    {
+      "name": "job version stale",
+      "pass": true
+    },
+    {
+      "name": "message version stale",
+      "pass": true
+    },
+    {
+      "name": "reply chain",
+      "pass": true
+    },
+    {
+      "name": "no arbitrary payload",
+      "pass": true
+    },
+    {
+      "name": "invalid schema",
+      "pass": true
+    },
+    {
+      "name": "inaccessible references",
+      "pass": true
+    },
+    {
+      "name": "checkpoint must be referenced",
+      "pass": true
+    },
+    {
+      "name": "checkpoint readback",
+      "pass": true
+    },
+    {
+      "name": "ack before handoff",
+      "pass": true
+    },
+    {
+      "name": "wrong direction ACK",
+      "pass": true
+    },
+    {
+      "name": "ACK exact checkpoint",
+      "pass": true
+    },
+    {
+      "name": "result without readback",
+      "pass": true
+    },
+    {
+      "name": "receipt exact result",
+      "pass": true
+    },
+    {
+      "name": "closed cannot advance",
+      "pass": true
+    },
+    {
+      "name": "blocker recorded",
+      "pass": true
+    },
+    {
+      "name": "blocker without reason",
+      "pass": true
+    },
+    {
+      "name": "blocked result denied",
+      "pass": true
+    },
+    {
+      "name": "unverified resolution denied",
+      "pass": true
+    },
+    {
+      "name": "resolution requires new ack",
+      "pass": true
+    },
+    {
+      "name": "resumed ack",
+      "pass": true
+    },
+    {
+      "name": "no progress before resumed ack",
+      "pass": true
+    },
+    {
+      "name": "URL not opaque reference",
+      "pass": true
+    },
+    {
+      "name": "journal immutable on replay",
+      "pass": true
+    },
+    {
+      "name": "unknown message cannot grant permission",
+      "pass": true
+    }
+  ]
+}
