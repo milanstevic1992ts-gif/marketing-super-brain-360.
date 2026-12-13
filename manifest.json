@@ -1,6 +1,6 @@
 {
   "name": "Marketing Super Brain 360",
-  "version": "2.8.0",
+  "version": "2.9.0",
   "status": "agent_handoff_ready",
   "runtime": "dot_activation_not_confirmed",
   "operational_memory": "Google Drive",
@@ -76,5 +76,8 @@
   "campaign_engine_acceptance": "synthetic_contract_pass_live_integration_and_pilot_pending",
   "agent_communication": "communication/v2.8/README.md",
   "agent_communication_report": "communication/v2.8/test-report.json",
-  "agent_communication_acceptance": "synthetic_contract_pass_live_transport_and_persistence_pending"
+  "agent_communication_acceptance": "synthetic_contract_pass_live_transport_and_persistence_pending",
+  "cost_performance": "economics/v2.9/README.md",
+  "cost_performance_report": "economics/v2.9/test-report.json",
+  "cost_performance_acceptance": "synthetic_contract_pass_live_budget_provider_and_benchmark_pending"
 }

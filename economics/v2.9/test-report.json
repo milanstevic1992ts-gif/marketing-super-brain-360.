@@ -1,0 +1,195 @@
+{
+  "scope": "synthetic pure functions executed in JavaScript isolate; no live provider usage",
+  "passed": 47,
+  "total": 47,
+  "results": [
+    {
+      "name": "reserve separate units",
+      "pass": true
+    },
+    {
+      "name": "original unchanged",
+      "pass": true
+    },
+    {
+      "name": "budget exceed credits",
+      "pass": true
+    },
+    {
+      "name": "budget exceed cash",
+      "pass": true
+    },
+    {
+      "name": "negative units blocked",
+      "pass": true
+    },
+    {
+      "name": "fractional units blocked",
+      "pass": true
+    },
+    {
+      "name": "unknown unit blocked",
+      "pass": true
+    },
+    {
+      "name": "missing unit blocked",
+      "pass": true
+    },
+    {
+      "name": "unverified quote",
+      "pass": true
+    },
+    {
+      "name": "unverified cap",
+      "pass": true
+    },
+    {
+      "name": "no mandate",
+      "pass": true
+    },
+    {
+      "name": "no lease",
+      "pass": true
+    },
+    {
+      "name": "closed window",
+      "pass": true
+    },
+    {
+      "name": "wrong brand",
+      "pass": true
+    },
+    {
+      "name": "wrong policy",
+      "pass": true
+    },
+    {
+      "name": "replay idempotent",
+      "pass": true
+    },
+    {
+      "name": "altered replay rejected",
+      "pass": true
+    },
+    {
+      "name": "stale version rejected",
+      "pass": true
+    },
+    {
+      "name": "second run same job denied",
+      "pass": true
+    },
+    {
+      "name": "uncertain keeps reservation",
+      "pass": true
+    },
+    {
+      "name": "uncertain blocks retry",
+      "pass": true
+    },
+    {
+      "name": "unverified actual blocked",
+      "pass": true
+    },
+    {
+      "name": "verified settlement",
+      "pass": true
+    },
+    {
+      "name": "settlement idempotent",
+      "pass": true
+    },
+    {
+      "name": "no second settlement",
+      "pass": true
+    },
+    {
+      "name": "release requires no charge proof",
+      "pass": true
+    },
+    {
+      "name": "release after reconciliation",
+      "pass": true
+    },
+    {
+      "name": "actual overrun retained and freezes",
+      "pass": true
+    },
+    {
+      "name": "overrun blocks next reservation",
+      "pass": true
+    },
+    {
+      "name": "least cost qualified selected",
+      "pass": true
+    },
+    {
+      "name": "quality overrides cheap model",
+      "pass": true
+    },
+    {
+      "name": "unverified quality excluded",
+      "pass": true
+    },
+    {
+      "name": "privacy excludes model",
+      "pass": true
+    },
+    {
+      "name": "budget excludes model",
+      "pass": true
+    },
+    {
+      "name": "attempt cap",
+      "pass": true
+    },
+    {
+      "name": "different cost basis excluded",
+      "pass": true
+    },
+    {
+      "name": "unknown cost excluded",
+      "pass": true
+    },
+    {
+      "name": "stale catalog excluded",
+      "pass": true
+    },
+    {
+      "name": "latency requirement",
+      "pass": true
+    },
+    {
+      "name": "selection not authorization",
+      "pass": true
+    },
+    {
+      "name": "duplicate candidate blocked",
+      "pass": true
+    },
+    {
+      "name": "cost per qualified lead",
+      "pass": true
+    },
+    {
+      "name": "zero leads not zero cost",
+      "pass": true
+    },
+    {
+      "name": "missing cost not zero",
+      "pass": true
+    },
+    {
+      "name": "mismatched scope excluded",
+      "pass": true
+    },
+    {
+      "name": "incomplete ledger excluded",
+      "pass": true
+    },
+    {
+      "name": "not causal",
+      "pass": true
+    }
+  ]
+}

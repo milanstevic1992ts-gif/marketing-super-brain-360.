@@ -1,0 +1,2 @@
+# Acceptance v2.9
+Synthetic pure logic tests: test-report.json. Pending live gates: actual approved budgets and current verified provider pricing/entitlements; actual local/premium benchmarks; persistent atomic multi-scope reservations and attempt limits; concurrent contention, crash, late usage and window rollover tests; provider hard caps and verified usage reconciliation; real cost and commercial outcome readback; isolated end-to-end integration and owner approval. Do not activate automatic routing/spending from this candidate. Earlier gates remain binding.

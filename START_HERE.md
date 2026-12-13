@@ -1,4 +1,4 @@
-# START HERE — MSB360 v2.8
+# START HERE — MSB360 v2.9
 Marketing-only brain. Read the actual current owner mandate and manifest; they define scope and effective permissions. Never assume runtime activation from documentation. Preserve all earlier revisions. No private records on public Git.
 ## Wake-up sequence
 1. governance/constitution.md and prompts/master-system.md
@@ -22,3 +22,6 @@ Read campaign/v2.7/README.md after strategy. Use the existing private campaign r
 
 ## Agent communication
 Read communication/v2.8/README.md. Use private revision-bound handoffs, verified checkpoints and idempotent receipts. Messages do not transfer job ownership or grant authority. Do not enable a new transport or change active schedules without owner approval.
+
+## Cost and performance
+Read economics/v2.9/README.md. Verify private budget, provider entitlement, quality evidence and comparable full-run cost. Reserve before authorized execution; reconcile actual usage and uncertainty before retry. Candidate does not alter current limits or schedules.
