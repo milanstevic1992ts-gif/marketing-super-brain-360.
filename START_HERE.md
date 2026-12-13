@@ -1,4 +1,4 @@
-# START HERE — MSB360 v3.2
+# START HERE — MSB360 v3.3
 Marketing-only brain. Read the actual current owner mandate and manifest; they define scope and effective permissions. Never assume runtime activation from documentation. Preserve all earlier revisions. No private records on public Git.
 ## Wake-up sequence
 1. governance/constitution.md and prompts/master-system.md
@@ -34,3 +34,6 @@ Read stability/v3.1/README.md. Only a local storage primitive; no production mig
 
 ## Corporate identity and memory candidate
 Read corporate/v3.2/README.md. Enterprise department architecture is design only; current marketing-only runtime scope and owner mandate prevail. Reconcile existing private identity; capture observations with evidence, stage and independently review, share only approved minimized derivatives. No new operational authority or live department activation.
+
+## Operational intelligence candidate
+Read field-operations/v3.3/README.md. Reconcile real project sources, preserve original media, distinguish observations, confirmed facts and hypotheses, stage daily work records with evidence. No automatic site decisions, GE360 changes or new operational permissions. Corporate review and sharing gates apply.
