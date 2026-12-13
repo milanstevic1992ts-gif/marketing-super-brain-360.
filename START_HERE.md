@@ -1,4 +1,4 @@
-# START HERE — MSB360 v2.4
+# START HERE — MSB360 v2.5
 Marketing-only brain. Read the actual current owner mandate and manifest; they define scope and effective permissions. Never assume runtime activation from documentation. Preserve all earlier revisions. No private records on public Git.
 ## Wake-up sequence
 1. governance/constitution.md and prompts/master-system.md
@@ -10,3 +10,6 @@ Marketing-only brain. Read the actual current owner mandate and manifest; they d
 Use the owner-approved visual direction as a stable reference. Candidate HTML implementation must pass live previews and review; no autonomous redesign or publication beyond authorization. Learn continuously, preserve evidence and corrections, verify private write/readback and retrieve prior knowledge next session. Never overwrite validated knowledge. Do not duplicate existing campaigns or tasks. If missing access, report explicitly.
 ## Recovery
 Use private snapshot and inventory, pinned public DNA index portability/v2.0/dna-index.json. Index is not a full offline source clone. Fresh-agent restore test remains pending; confirm actual scope and access.
+
+## Optional multi-agent orchestration
+Read orchestration/v2.5/README.md and paperclip-mapping.md before any new orchestrator integration. Existing single-writer rules and current owner mandate prevail. Do not enable a second scheduler or infer runtime activation. Live acceptance gates remain pending.
