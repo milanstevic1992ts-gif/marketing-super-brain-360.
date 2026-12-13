@@ -1,6 +1,6 @@
 {
   "name": "Marketing Super Brain 360",
-  "version": "3.4.0",
+  "version": "3.5.0",
   "status": "agent_handoff_ready",
   "runtime": "dot_activation_not_confirmed",
   "operational_memory": "Google Drive",
@@ -96,5 +96,8 @@
   "operational_intelligence_acceptance": "synthetic_and_v32_contract_integration_pass_live_project_and_persistence_pending",
   "technical_research": "technical-research/v3.4/README.md",
   "technical_research_report": "technical-research/v3.4/test-report.json",
-  "technical_research_acceptance": "synthetic_and_v32_contract_integration_pass_live_sources_trials_and_review_pending"
+  "technical_research_acceptance": "synthetic_and_v32_contract_integration_pass_live_sources_trials_and_review_pending",
+  "ge360_integration": "ge360/v3.5/README.md",
+  "ge360_integration_report": "ge360/v3.5/test-report.json",
+  "ge360_integration_acceptance": "public_source_contract_inspected_synthetic_projection_pass_live_scoped_adapter_pending"
 }
