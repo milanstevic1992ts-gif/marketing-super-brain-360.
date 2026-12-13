@@ -108,5 +108,7 @@
   "customer_intelligence": "customer-intelligence/v1.0/README.md",
   "customer_intelligence_acceptance": "existing_baseline_extended_private_addendum_staged_live_cohort_finance_review_and_runtime_pending",
   "economic_intelligence": "economic-intelligence/v1.0/README.md",
-  "economic_intelligence_acceptance": "private_mandate_staged_live_cost_reconciliation_financial_review_and_runtime_pending"
+  "economic_intelligence_acceptance": "private_mandate_staged_live_cost_reconciliation_financial_review_and_runtime_pending",
+  "executive_intelligence": "executive-intelligence/v1.0/README.md",
+  "executive_intelligence_acceptance": "private_protocol_staged_live_decision_pilot_independent_review_and_runtime_pending"
 }
