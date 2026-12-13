@@ -1,0 +1,14 @@
+# Economic Intelligence Engine 1.0 — enterprise candidate
+Business/job economics, distinct from provider and AI cost intelligence v2.9. Integrates GE360 v3.5, corporate v3.2, customer intelligence, market intelligence, strategy v2.6 and cross-department learning v3.6. GE360 and authorized finance records remain authoritative; no duplicate ledger or changes to operational mandates.
+
+## Inputs and reconciliation
+Use a trusted scoped read-only adapter after actual quote, labor, expense and accounting schemas are inspected. Keep raw exports local and private. Match brand, source instance, stable project ID, accounting period and revision. Separate quote versions, accepted scope, approved variations, earned revenue, invoices, credits and cash receipts. Do not sum invoice and payment. Deduplicate expenses, refunds, allocations and labor. Use integer minor units with declared currency and consistent tax/accounting basis; owner and qualified professional confirm accounting and tax treatment. Owner labor must not silently be treated as free: separate actual cash cost and imputed economic cost scenarios. Do not mix person-hours and crew-hours. Missing inputs remain null; conflict or incomparable basis blocks a conclusion.
+
+## Metrics
+Direct contribution = earned revenue minus reconciled direct material, loaded labor, subcontract and other site costs. Direct margin = contribution / positive revenue. Contribution per person-hour = contribution / positive comparable person-hours. These are not net profit. Allocated overhead and taxes are separate. Compare actual and approved planned costs/hours on same scope; quantify approved changes independently. Productivity uses accepted completed quantity and comparable units and conditions. Capacity uses available qualified person-hours less commitments and nonproductive time not previously deducted. Negative capacity indicates overload. No automatic pricing, purchases, scheduling, staffing or accounting decisions.
+
+## Learning
+Pilot consecutive closed jobs, including losses, with explicit period and coverage. Do not compare incomplete or unmatched cohorts. Link demand and conversions to contribution, quality, rework and capacity; no automatic ranking when evidence is missing. Marketing only receives approved minimized aggregates; suppress identifying small cells. Stage findings and proposed experiments in existing Memory Core, obtain independent review, preserve revision and provenance. No data, private links or credentials on public Git.
+
+## Acceptance
+E01 source/schema audit and scoped permissions; E02 reconciliation and readback; E03 comparable accounting basis and complete costs; E04 sample validation and qualified review; E05 canonical learning registration; E06 approved cross-department derivative and runtime receipt. No new scheduler. This is a specification only, not a financial integration or deployed agent.
