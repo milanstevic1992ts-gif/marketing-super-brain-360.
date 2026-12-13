@@ -106,5 +106,7 @@
   "cross_department_learning_report": "learning/v3.6/test-report.json",
   "cross_department_learning_acceptance": "synthetic_v32_share_stage_integration_pass_live_reuse_persistence_review_pending",
   "customer_intelligence": "customer-intelligence/v1.0/README.md",
-  "customer_intelligence_acceptance": "existing_baseline_extended_private_addendum_staged_live_cohort_finance_review_and_runtime_pending"
+  "customer_intelligence_acceptance": "existing_baseline_extended_private_addendum_staged_live_cohort_finance_review_and_runtime_pending",
+  "economic_intelligence": "economic-intelligence/v1.0/README.md",
+  "economic_intelligence_acceptance": "private_mandate_staged_live_cost_reconciliation_financial_review_and_runtime_pending"
 }
