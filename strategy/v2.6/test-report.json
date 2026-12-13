@@ -1,0 +1,175 @@
+{
+  "scope": "synthetic pure functions executed in JavaScript isolate; no live data or runtime",
+  "passed": 42,
+  "total": 42,
+  "results": [
+    {
+      "name": "complete strategy yields brief",
+      "pass": true
+    },
+    {
+      "name": "brief never grants delivery",
+      "pass": true
+    },
+    {
+      "name": "source evidence retained",
+      "pass": true
+    },
+    {
+      "name": "brand mismatch",
+      "pass": true
+    },
+    {
+      "name": "stale profile",
+      "pass": true
+    },
+    {
+      "name": "runtime stale profile",
+      "pass": true
+    },
+    {
+      "name": "unapproved profile",
+      "pass": true
+    },
+    {
+      "name": "unverified context",
+      "pass": true
+    },
+    {
+      "name": "missing mandate",
+      "pass": true
+    },
+    {
+      "name": "missing strategy revision",
+      "pass": true
+    },
+    {
+      "name": "unknown service",
+      "pass": true
+    },
+    {
+      "name": "duplicate service ID",
+      "pass": true
+    },
+    {
+      "name": "wrong territory",
+      "pass": true
+    },
+    {
+      "name": "wrong audience",
+      "pass": true
+    },
+    {
+      "name": "unknown offer",
+      "pass": true
+    },
+    {
+      "name": "missing offer proof",
+      "pass": true
+    },
+    {
+      "name": "missing differentiation proof",
+      "pass": true
+    },
+    {
+      "name": "missing need",
+      "pass": true
+    },
+    {
+      "name": "missing objection",
+      "pass": true
+    },
+    {
+      "name": "missing hypothesis",
+      "pass": true
+    },
+    {
+      "name": "unavailable capacity",
+      "pass": true
+    },
+    {
+      "name": "capacity wrong service",
+      "pass": true
+    },
+    {
+      "name": "CTA not approved",
+      "pass": true
+    },
+    {
+      "name": "unapproved channel",
+      "pass": true
+    },
+    {
+      "name": "duplicate channels",
+      "pass": true
+    },
+    {
+      "name": "vanity metric not primary",
+      "pass": true
+    },
+    {
+      "name": "measurement target positive",
+      "pass": true
+    },
+    {
+      "name": "measurement source approved",
+      "pass": true
+    },
+    {
+      "name": "unknown baseline explained",
+      "pass": true
+    },
+    {
+      "name": "zero baseline requires evidence",
+      "pass": true
+    },
+    {
+      "name": "verified zero baseline accepted",
+      "pass": true
+    },
+    {
+      "name": "priority score max",
+      "pass": true
+    },
+    {
+      "name": "unknown priority not zero",
+      "pass": true
+    },
+    {
+      "name": "capacity veto",
+      "pass": true
+    },
+    {
+      "name": "valid matched observation",
+      "pass": true
+    },
+    {
+      "name": "different scope incomparable",
+      "pass": true
+    },
+    {
+      "name": "different metric incomparable",
+      "pass": true
+    },
+    {
+      "name": "different window incomparable",
+      "pass": true
+    },
+    {
+      "name": "missing outcome not zero",
+      "pass": true
+    },
+    {
+      "name": "no automatic causal inference",
+      "pass": true
+    },
+    {
+      "name": "no automatic knowledge promotion",
+      "pass": true
+    },
+    {
+      "name": "malformed input blocked",
+      "pass": true
+    }
+  ]
+}

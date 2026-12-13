@@ -1,6 +1,6 @@
 {
   "name": "Marketing Super Brain 360",
-  "version": "2.5.0",
+  "version": "2.6.0",
   "status": "agent_handoff_ready",
   "runtime": "dot_activation_not_confirmed",
   "operational_memory": "Google Drive",
@@ -67,5 +67,8 @@
   "multi_agent_test_report": "orchestration/v2.5/test-report.json",
   "paperclip_mapping": "orchestration/v2.5/paperclip-mapping.md",
   "multi_agent_acceptance": "synthetic_contract_pass_live_runtime_pending",
-  "portability_index_note": "historical pinned v2.0 snapshot; new restricted export and fresh-agent restore pending"
+  "portability_index_note": "historical pinned v2.0 snapshot; new restricted export and fresh-agent restore pending",
+  "business_strategy": "strategy/v2.6/README.md",
+  "business_strategy_report": "strategy/v2.6/test-report.json",
+  "business_strategy_acceptance": "synthetic_contract_pass_private_profile_and_live_campaign_pending"
 }

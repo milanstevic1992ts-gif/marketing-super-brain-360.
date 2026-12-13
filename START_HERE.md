@@ -1,4 +1,4 @@
-# START HERE — MSB360 v2.5
+# START HERE — MSB360 v2.6
 Marketing-only brain. Read the actual current owner mandate and manifest; they define scope and effective permissions. Never assume runtime activation from documentation. Preserve all earlier revisions. No private records on public Git.
 ## Wake-up sequence
 1. governance/constitution.md and prompts/master-system.md
@@ -13,3 +13,6 @@ Use private snapshot and inventory, pinned public DNA index portability/v2.0/dna
 
 ## Optional multi-agent orchestration
 Read orchestration/v2.5/README.md and paperclip-mapping.md before any new orchestrator integration. Existing single-writer rules and current owner mandate prevail. Do not enable a second scheduler or infer runtime activation. Live acceptance gates remain pending.
+
+## Business strategy before production
+Read strategy/v2.6/README.md. Retrieve current approved private profile, service scope, customer need, evidence, capacity, roadmap and commercial metric before selecting outputs. Do not fabricate missing business facts or create competing registers. Candidate gates do not change active workflows or mandates.
