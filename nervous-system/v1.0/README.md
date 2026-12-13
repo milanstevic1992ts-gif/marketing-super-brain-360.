@@ -1,0 +1,17 @@
+# Brain Nervous System 1.0 — event routing candidate
+Connects Executive, Market, Customer, Economic, Operations, Technical Research and Learning with existing v2.5 orchestration, v2.8 communication, v3.1 storage, v3.6 learning and v4.0 enterprise bootstrap. No new active roles, grants, production transport, scheduler or registry.
+
+## Signal intake
+Only minimal structured opaque references, never personal records, commands or raw media. The authorized source supplies stable source identity, event and subject IDs, current source revision and evidence reference. A trusted runtime must authenticate, authorize, inspect actual source evidence, verify brand and source revisions, and retrieve complete matching canonical event/job records. Inputs to the reference planner are attestations, not verification mechanisms. Route changes require owner-approved revision. A route is a review proposal, never a work assignment or permission.
+
+## Reference planner
+planSignal proposes one review key per brand, source, subject and route; use stable source subject IDs to avoid duplicates across revisions. Different source systems are distinct: reconcile cross-source mappings privately before creating jobs. It returns propose, reuse, duplicate, review_revision, reconcile or blocked. Duplicate event ID with changed content stops. Existing delivery uncertainty takes precedence over replay; no new execution without actual provider reconciliation. Fingerprint is canonical comparison text, not a cryptographic signature. Events and mapping snapshots must be validated and read under transaction by trusted code. Do not treat stale or partial snapshots as authorization.
+
+## Runtime integration
+Existing canonical job registry remains authoritative; bind proposed route to an existing v2.5 job or approved private job creation contract, without adding an independent lifecycle. Persist intake identity, job mapping and outbox atomically under CAS and uniqueness; v3.1 alone does not provide cross-record transaction/outbox/lease implementation. Only approved orchestrator may acquire exclusive checkout, recheck current mandate, permissions, source and budget. Use v2.8 HANDOFF -> ACK -> PROGRESS -> RESULT -> RECEIPT with verified private checkpoints. After interruption, restore checkpoint, reconcile actual external state before retry, and retain the same event/job identities. For revised inputs create a revision proposal, not a duplicate job. Independent review precedes any learning promotion through v3.2/v3.6.
+
+## Paperclip
+Use existing v3.0 sandbox read-only preflight; Paperclip may orchestrate existing private job IDs, not become the knowledge authority. Actual installed API, identities, durable outbox, lease expiry/fencing, atomic mapping, provider recovery, source grants, schedule exclusivity and storage restore require live acceptance. No agent creation or timer from this module. No private references or real records in public Git.
+
+## Validation
+19 synthetic checks executed against the same function and harness used to generate core.mjs and core.test.mjs in a JavaScript isolate; see test-report.json. Run node nervous-system/v1.0/core.test.mjs in an isolated checkout. Node runner, actual integration with v2.5/v2.8/v3.1, cross-agent transport and Debian crash recovery are not yet tested by this release. The v4.0 source index and audit remain historical; do not present this addition as included in the old regression. No active runtime claimed.
