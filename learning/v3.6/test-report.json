@@ -1,0 +1,175 @@
+{
+  "scope": "synthetic JS tests executing actual V3.2 shareDecision and stageObservation; no live storage or agents",
+  "passed": 42,
+  "total": 42,
+  "results": [
+    {
+      "name": "actual corporate sharing gate accepts reuse",
+      "pass": true
+    },
+    {
+      "name": "no action authorization",
+      "pass": true
+    },
+    {
+      "name": "no raw references",
+      "pass": true
+    },
+    {
+      "name": "current revision mandatory",
+      "pass": true
+    },
+    {
+      "name": "source expiry",
+      "pass": true
+    },
+    {
+      "name": "source revoked",
+      "pass": true
+    },
+    {
+      "name": "grant revoked",
+      "pass": true
+    },
+    {
+      "name": "grant expiry",
+      "pass": true
+    },
+    {
+      "name": "no project consent",
+      "pass": true
+    },
+    {
+      "name": "no cross brand",
+      "pass": true
+    },
+    {
+      "name": "no unverified record",
+      "pass": true
+    },
+    {
+      "name": "purpose checked",
+      "pass": true
+    },
+    {
+      "name": "derivative must be readable",
+      "pass": true
+    },
+    {
+      "name": "applicability reviewed",
+      "pass": true
+    },
+    {
+      "name": "conflict blocks",
+      "pass": true
+    },
+    {
+      "name": "receipt confirms read not work",
+      "pass": true
+    },
+    {
+      "name": "receipt needs saved plan",
+      "pass": true
+    },
+    {
+      "name": "actual derivative read required",
+      "pass": true
+    },
+    {
+      "name": "receipt wrong task",
+      "pass": true
+    },
+    {
+      "name": "recheck grant on receipt",
+      "pass": true
+    },
+    {
+      "name": "changed plan denied",
+      "pass": true
+    },
+    {
+      "name": "stable reuse key",
+      "pass": true
+    },
+    {
+      "name": "revision changes reuse key",
+      "pass": true
+    },
+    {
+      "name": "new reuse proposal",
+      "pass": true
+    },
+    {
+      "name": "existing reuse",
+      "pass": true
+    },
+    {
+      "name": "revoked reuse blocked",
+      "pass": true
+    },
+    {
+      "name": "changed grant reconciliation",
+      "pass": true
+    },
+    {
+      "name": "duplicate plan rejected",
+      "pass": true
+    },
+    {
+      "name": "duplicate registry rejected",
+      "pass": true
+    },
+    {
+      "name": "incomplete register",
+      "pass": true
+    },
+    {
+      "name": "measured feedback staged",
+      "pass": true
+    },
+    {
+      "name": "no automatic promotion",
+      "pass": true
+    },
+    {
+      "name": "missing measurement rejected",
+      "pass": true
+    },
+    {
+      "name": "noncomparable result denied",
+      "pass": true
+    },
+    {
+      "name": "effect contradicts data",
+      "pass": true
+    },
+    {
+      "name": "failure preserved",
+      "pass": true
+    },
+    {
+      "name": "not applied not benefit",
+      "pass": true
+    },
+    {
+      "name": "unknown stays unmeasured",
+      "pass": true
+    },
+    {
+      "name": "recheck revoked grant",
+      "pass": true
+    },
+    {
+      "name": "different actor denied",
+      "pass": true
+    },
+    {
+      "name": "unconfirmed receipt denied",
+      "pass": true
+    },
+    {
+      "name": "V3.6 feedback accepted by actual V3.2 staging",
+      "pass": true
+    }
+  ]
+}

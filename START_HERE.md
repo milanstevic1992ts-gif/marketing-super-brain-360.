@@ -1,4 +1,4 @@
-# START HERE — MSB360 v3.5
+# START HERE — MSB360 v3.6
 Marketing-only brain. Read the actual current owner mandate and manifest; they define scope and effective permissions. Never assume runtime activation from documentation. Preserve all earlier revisions. No private records on public Git.
 ## Wake-up sequence
 1. governance/constitution.md and prompts/master-system.md
@@ -46,3 +46,6 @@ Read ge360/v3.5/README.md. GE360 remains operational authority; use authorized l
 
 ## Market intelligence candidate
 Read market-intelligence/v1.0/README.md. Retrieve authorized private research staging, independently verify sources, reconcile with existing Memory Core and apply corporate handoff gates. No new active agent, publication permission or scheduler.
+
+## Cross-department learning candidate
+Read learning/v3.6/README.md. Reuse verified current knowledge only via purpose-bound grants and actual readback; stage measured, failed and inconclusive outcomes for independent review. No automatic promotion, new roles, permissions or production action.
