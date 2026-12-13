@@ -115,5 +115,8 @@
   "enterprise_audit": "enterprise/v4.0/audit-report.json",
   "enterprise_source_index": "enterprise/v4.0/source-index.json",
   "enterprise_bootstrap": "enterprise/v4.0/agent-bootstrap.md",
-  "enterprise_release_acceptance": "consolidated_candidate_regression_pass_live_runtime_blocked"
+  "enterprise_release_acceptance": "consolidated_candidate_regression_pass_live_runtime_blocked",
+  "nervous_system": "nervous-system/v1.0/README.md",
+  "nervous_system_report": "nervous-system/v1.0/test-report.json",
+  "nervous_system_acceptance": "signal_planner_19_synthetic_pass_live_atomic_mapping_transport_and_recovery_pending"
 }
