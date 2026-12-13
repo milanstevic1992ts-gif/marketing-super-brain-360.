@@ -52,3 +52,6 @@ Read learning/v3.6/README.md. Reuse verified current knowledge only via purpose-
 
 ## Customer intelligence candidate
 Read customer-intelligence/v1.0/README.md and retrieve the authorized existing customer baseline and addendum. Reconcile market hypotheses with real commercial outcomes via existing conversion, GE360 and corporate contracts. No duplicate CRM, new scheduler or operational permissions.
+
+## Economic intelligence candidate
+Read economic-intelligence/v1.0/README.md and retrieve the authorized private mandate. Reconcile job costs, earned revenue, labor and capacity through GE360 and approved finance records; share only approved minimized derivatives. No duplicate ledger, new scheduler or automatic financial decisions.
