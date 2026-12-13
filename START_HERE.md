@@ -1,4 +1,4 @@
-# START HERE — MSB360 v2.6
+# START HERE — MSB360 v2.7
 Marketing-only brain. Read the actual current owner mandate and manifest; they define scope and effective permissions. Never assume runtime activation from documentation. Preserve all earlier revisions. No private records on public Git.
 ## Wake-up sequence
 1. governance/constitution.md and prompts/master-system.md
@@ -16,3 +16,6 @@ Read orchestration/v2.5/README.md and paperclip-mapping.md before any new orches
 
 ## Business strategy before production
 Read strategy/v2.6/README.md. Retrieve current approved private profile, service scope, customer need, evidence, capacity, roadmap and commercial metric before selecting outputs. Do not fabricate missing business facts or create competing registers. Candidate gates do not change active workflows or mandates.
+
+## Coordinated campaign planning
+Read campaign/v2.7/README.md after strategy. Use the existing private campaign register, stable item keys, source revisions, dependencies and independent review. No publication or paid work inferred from plan eligibility. Existing schedules and mandates remain unchanged.
