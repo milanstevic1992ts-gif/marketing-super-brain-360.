@@ -61,3 +61,6 @@ Read executive-intelligence/v1.0/README.md and retrieve the authorized private e
 
 ## Enterprise V4.0 unified entry
 Read enterprise/v4.0/README.md, master-identity.md and agent-bootstrap.md before optional enterprise candidate modules. Use source-index.json to locate pinned baseline contracts and audit-report.json for tested scope. No production authorization; activation-plan.md live gates remain pending. Existing marketing mandate and all existing schedules prevail.
+
+## Brain nervous system candidate
+Read nervous-system/v1.0/README.md after enterprise v4.0 bootstrap. Use the signal planner to propose review routes, with existing canonical jobs, handoffs, persistence and learning contracts. Reconcile uncertain external outcomes before retry. The pinned enterprise audit predates this addition; no new scheduler, live transport or execution permission.
