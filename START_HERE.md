@@ -1,4 +1,4 @@
-# START HERE — MSB360 v4.0
+# START HERE — MSB360 v4.1
 Marketing-only brain. Read the actual current owner mandate and manifest; they define scope and effective permissions. Never assume runtime activation from documentation. Preserve all earlier revisions. No private records on public Git.
 ## Wake-up sequence
 1. governance/constitution.md and prompts/master-system.md
@@ -64,3 +64,6 @@ Read enterprise/v4.0/README.md, master-identity.md and agent-bootstrap.md before
 
 ## Brain nervous system candidate
 Read nervous-system/v1.0/README.md after enterprise v4.0 bootstrap. Use the signal planner to propose review routes, with existing canonical jobs, handoffs, persistence and learning contracts. Reconcile uncertain external outcomes before retry. The pinned enterprise audit predates this addition; no new scheduler, live transport or execution permission.
+
+## Low-resource deployment candidate
+Read resources/v4.1/README.md and deployment.md. Measure actual host before deploying. Single local slot, resource reservation and no automatic execution; current production services and permissions unchanged.

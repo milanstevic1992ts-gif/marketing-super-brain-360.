@@ -1,0 +1,156 @@
+{
+  "scope": "Synthetic JS policy checks actually executed; 8 local Python probe checks including real Linux sample and GPU parser fixtures; no target Debian or live GPU/PSI verification",
+  "policyPassed": 35,
+  "policyTotal": 35,
+  "probePassed": 8,
+  "probeTotal": 8,
+  "passed": 43,
+  "total": 43,
+  "results": [
+    {
+      "name": "eligible local reservation",
+      "pass": true
+    },
+    {
+      "name": "no execution authority",
+      "pass": true
+    },
+    {
+      "name": "block missing telemetryVerified",
+      "pass": true
+    },
+    {
+      "name": "block missing hostAndCgroupScopeVerified",
+      "pass": true
+    },
+    {
+      "name": "block missing policyApproved",
+      "pass": true
+    },
+    {
+      "name": "block missing estimateVerified",
+      "pass": true
+    },
+    {
+      "name": "block missing essentialServicesHealthy",
+      "pass": true
+    },
+    {
+      "name": "block missing schedulerStateVerified",
+      "pass": true
+    },
+    {
+      "name": "block missing swapTrendVerified",
+      "pass": true
+    },
+    {
+      "name": "block missing singleModelFitVerified",
+      "pass": true
+    },
+    {
+      "name": "stale telemetry",
+      "pass": true
+    },
+    {
+      "name": "future telemetry",
+      "pass": true
+    },
+    {
+      "name": "missing PSI",
+      "pass": true
+    },
+    {
+      "name": "RAM reserve",
+      "pass": true
+    },
+    {
+      "name": "disk reserve",
+      "pass": true
+    },
+    {
+      "name": "CPU load",
+      "pass": true
+    },
+    {
+      "name": "effective CPU quota",
+      "pass": true
+    },
+    {
+      "name": "memory pressure",
+      "pass": true
+    },
+    {
+      "name": "swap trend",
+      "pass": true
+    },
+    {
+      "name": "unknown swap trend",
+      "pass": true
+    },
+    {
+      "name": "one local slot",
+      "pass": true
+    },
+    {
+      "name": "loaded model count",
+      "pass": true
+    },
+    {
+      "name": "model switch must reconcile",
+      "pass": true
+    },
+    {
+      "name": "context max",
+      "pass": true
+    },
+    {
+      "name": "GPU absent",
+      "pass": true
+    },
+    {
+      "name": "GPU duplicated",
+      "pass": true
+    },
+    {
+      "name": "VRAM reserve",
+      "pass": true
+    },
+    {
+      "name": "temperature limit",
+      "pass": true
+    },
+    {
+      "name": "GPU busy",
+      "pass": true
+    },
+    {
+      "name": "heavy task route review",
+      "pass": true
+    },
+    {
+      "name": "cloud is not automatic",
+      "pass": true
+    },
+    {
+      "name": "CPU light without GPU",
+      "pass": true
+    },
+    {
+      "name": "CPU task cannot hide GPU cost",
+      "pass": true
+    },
+    {
+      "name": "scope RAM cannot exceed host",
+      "pass": true
+    },
+    {
+      "name": "invalid policy blocked",
+      "pass": true
+    }
+  ],
+  "pythonBlobHashes": {
+    "probe": "573c934d044d1f46dfd9291a157c6d5fca828c84",
+    "tests": "9234f66b7484656ecd87bb37f82b35ca110fe025"
+  },
+  "targetHostMeasured": false
+}

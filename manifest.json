@@ -1,6 +1,6 @@
 {
   "name": "Marketing Super Brain 360",
-  "version": "4.0.0",
+  "version": "4.1.0",
   "status": "agent_handoff_ready",
   "runtime": "dot_activation_not_confirmed",
   "operational_memory": "Google Drive",
@@ -118,5 +118,8 @@
   "enterprise_release_acceptance": "consolidated_candidate_regression_pass_live_runtime_blocked",
   "nervous_system": "nervous-system/v1.0/README.md",
   "nervous_system_report": "nervous-system/v1.0/test-report.json",
-  "nervous_system_acceptance": "signal_planner_19_synthetic_pass_live_atomic_mapping_transport_and_recovery_pending"
+  "nervous_system_acceptance": "signal_planner_19_synthetic_pass_live_atomic_mapping_transport_and_recovery_pending",
+  "resource_guardian": "resources/v4.1/README.md",
+  "resource_guardian_report": "resources/v4.1/test-report.json",
+  "resource_guardian_acceptance": "policy_and_local_probe_tests_pass_target_host_cgroup_scheduler_pending"
 }
