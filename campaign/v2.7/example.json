@@ -1,0 +1,79 @@
+{
+  "exampleOnly": true,
+  "strategy": {
+    "ready": true,
+    "brief": {
+      "brandId": "demo",
+      "campaignId": "c",
+      "strategyRevision": "s1",
+      "profileRevision": "p1",
+      "ctaId": "contact",
+      "mandateRef": "m",
+      "channels": [
+        "wordpress",
+        "instagram",
+        "facebook"
+      ],
+      "measurement": {
+        "metric": "qualified_inquiries"
+      }
+    }
+  },
+  "request": {
+    "brandId": "demo",
+    "campaignId": "c",
+    "strategyRevision": "s1",
+    "sourceRevision": "src1",
+    "items": [
+      {
+        "id": "r",
+        "channel": "instagram",
+        "format": "reel",
+        "slot": "intro",
+        "purpose": "attract",
+        "hook": "question",
+        "stage": "awareness",
+        "ctaId": "contact",
+        "dependsOn": [
+          "a"
+        ],
+        "linkTo": "a",
+        "evidenceType": "educational",
+        "evidenceRefs": []
+      },
+      {
+        "id": "a",
+        "channel": "wordpress",
+        "format": "article",
+        "slot": "anchor",
+        "purpose": "explain",
+        "hook": "question",
+        "stage": "consideration",
+        "ctaId": "contact",
+        "dependsOn": [],
+        "linkTo": null,
+        "evidenceType": "educational",
+        "evidenceRefs": []
+      }
+    ]
+  },
+  "context": {
+    "verified": true,
+    "registryComplete": true,
+    "registryRevision": "reg1",
+    "brandId": "demo",
+    "currentStrategyRevision": "s1",
+    "currentProfileRevision": "p1",
+    "preparationAuthorized": true,
+    "approvedCtaIds": [
+      "contact"
+    ],
+    "siteIntentReviewed": true,
+    "authorizedProjectEvidence": [
+      "ev"
+    ],
+    "verifiedPublicUrls": [
+      "https://example.com/article"
+    ]
+  }
+}

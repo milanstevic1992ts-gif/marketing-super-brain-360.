@@ -1,0 +1,29 @@
+{
+  "exampleOnly": true,
+  "record": {
+    "companyId": "demo",
+    "brandId": "brand",
+    "department": "operations",
+    "recordId": "source1",
+    "revision": 2,
+    "status": "verified",
+    "kind": "project",
+    "access": "restricted",
+    "contentRef": "raw",
+    "evidenceRef": "original"
+  },
+  "request": {
+    "companyId": "demo",
+    "brandId": "brand",
+    "recordId": "source1",
+    "revision": 2,
+    "reuseId": "reuse1",
+    "taskId": "task1",
+    "sessionId": "session1",
+    "subjectId": "subject",
+    "objectiveRef": "objective",
+    "mandateRef": "mandate",
+    "destinationDepartment": "marketing",
+    "purpose": "case_study"
+  }
+}

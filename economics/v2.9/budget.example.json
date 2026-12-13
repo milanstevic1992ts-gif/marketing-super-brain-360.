@@ -1,0 +1,12 @@
+{
+  "exampleOnly": true,
+  "budgetId": "B1",
+  "brandId": "demo",
+  "windowId": "W1",
+  "policyRevision": "P1",
+  "limits": {
+    "eurMicros": 1000000,
+    "videoCredits": 15,
+    "tokens": 10000
+  }
+}

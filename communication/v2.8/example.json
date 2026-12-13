@@ -1,0 +1,35 @@
+{
+  "exampleOnly": true,
+  "scope": {
+    "threadId": "T1",
+    "brandId": "demo",
+    "campaignId": "C1",
+    "jobId": "J1",
+    "strategyRevision": "S1",
+    "sourceRevision": "R1",
+    "jobVersion": 0,
+    "senderId": "producer",
+    "recipientId": "reviewer"
+  },
+  "message": {
+    "schemaVersion": 1,
+    "messageId": "M1",
+    "threadId": "T1",
+    "brandId": "demo",
+    "campaignId": "C1",
+    "jobId": "J1",
+    "strategyRevision": "S1",
+    "sourceRevision": "R1",
+    "jobVersion": 0,
+    "senderId": "producer",
+    "recipientId": "reviewer",
+    "type": "HANDOFF",
+    "expectedVersion": 0,
+    "replyTo": null,
+    "refs": [
+      "cp1"
+    ],
+    "checkpointRef": "cp1",
+    "reasonCode": null
+  }
+}

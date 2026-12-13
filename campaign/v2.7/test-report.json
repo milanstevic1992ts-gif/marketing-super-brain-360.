@@ -1,0 +1,179 @@
+{
+  "scope": "synthetic pure functions executed in JavaScript isolate; no live runtime or actual existing-module integration",
+  "passed": 43,
+  "total": 43,
+  "results": [
+    {
+      "name": "valid campaign",
+      "pass": true
+    },
+    {
+      "name": "topological order",
+      "pass": true
+    },
+    {
+      "name": "no publication grant",
+      "pass": true
+    },
+    {
+      "name": "unapproved strategy",
+      "pass": true
+    },
+    {
+      "name": "scope mismatch",
+      "pass": true
+    },
+    {
+      "name": "stale strategy",
+      "pass": true
+    },
+    {
+      "name": "stale profile",
+      "pass": true
+    },
+    {
+      "name": "incomplete register",
+      "pass": true
+    },
+    {
+      "name": "missing preparation mandate",
+      "pass": true
+    },
+    {
+      "name": "unapproved CTA",
+      "pass": true
+    },
+    {
+      "name": "site intent required",
+      "pass": true
+    },
+    {
+      "name": "bad format",
+      "pass": true
+    },
+    {
+      "name": "duplicate IDs",
+      "pass": true
+    },
+    {
+      "name": "duplicate slots",
+      "pass": true
+    },
+    {
+      "name": "channel not approved",
+      "pass": true
+    },
+    {
+      "name": "missing dependency",
+      "pass": true
+    },
+    {
+      "name": "cycle rejected",
+      "pass": true
+    },
+    {
+      "name": "link must be dependency",
+      "pass": true
+    },
+    {
+      "name": "draft link withheld",
+      "pass": true
+    },
+    {
+      "name": "verified link permitted",
+      "pass": true
+    },
+    {
+      "name": "unverified URL withheld",
+      "pass": true
+    },
+    {
+      "name": "stale link withheld",
+      "pass": true
+    },
+    {
+      "name": "existing published reused",
+      "pass": true
+    },
+    {
+      "name": "changed source revision proposal",
+      "pass": true
+    },
+    {
+      "name": "uncertain publication reconciled",
+      "pass": true
+    },
+    {
+      "name": "scheduled reconciled",
+      "pass": true
+    },
+    {
+      "name": "unconfirmed publication rejected",
+      "pass": true
+    },
+    {
+      "name": "duplicate registry rejected",
+      "pass": true
+    },
+    {
+      "name": "same draft reused",
+      "pass": true
+    },
+    {
+      "name": "new strategy not duplicate",
+      "pass": true
+    },
+    {
+      "name": "real project proof required",
+      "pass": true
+    },
+    {
+      "name": "authorized project allowed",
+      "pass": true
+    },
+    {
+      "name": "fake case study rejected",
+      "pass": true
+    },
+    {
+      "name": "service page proposal only",
+      "pass": true
+    },
+    {
+      "name": "distinct orchestration slots",
+      "pass": true
+    },
+    {
+      "name": "key encodes delimiters",
+      "pass": true
+    },
+    {
+      "name": "dedup lead",
+      "pass": true
+    },
+    {
+      "name": "zero only complete register",
+      "pass": true
+    },
+    {
+      "name": "missing not zero",
+      "pass": true
+    },
+    {
+      "name": "cross campaign rejected",
+      "pass": true
+    },
+    {
+      "name": "unverified rejected",
+      "pass": true
+    },
+    {
+      "name": "unqualified not counted",
+      "pass": true
+    },
+    {
+      "name": "no causal inference",
+      "pass": true
+    }
+  ]
+}

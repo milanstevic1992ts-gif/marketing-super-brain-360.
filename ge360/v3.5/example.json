@@ -1,0 +1,57 @@
+{
+  "exampleOnly": true,
+  "jobs": {
+    "app": "GE360",
+    "module": "cantieri",
+    "formatVersion": 2,
+    "jobsites": [
+      {
+        "ge360Id": "00000000-0000-4000-8000-000000000001",
+        "status": "In corso",
+        "updatedAt": 123,
+        "clientName": "SYNTHETIC PRIVATE",
+        "address": "SYNTHETIC PRIVATE",
+        "title": "SYNTHETIC PRIVATE"
+      }
+    ]
+  },
+  "gallery": {
+    "schema": "ge360.galleria.v1",
+    "filesIncluded": false,
+    "photos": [
+      {
+        "ge360Id": "00000000-0000-4000-8000-000000000003",
+        "jobsiteId": "00000000-0000-4000-8000-000000000001",
+        "phase": "DURANTE",
+        "sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+        "sizeBytes": 1234,
+        "updatedAt": 456,
+        "localUri": "SYNTHETIC PRIVATE",
+        "driveUri": "SYNTHETIC PRIVATE",
+        "note": "SYNTHETIC PRIVATE"
+      }
+    ]
+  },
+  "context": {
+    "authenticated": true,
+    "readAuthorized": true,
+    "localTrustedAdapter": true,
+    "sourceReadbackVerified": true,
+    "companyId": "demo",
+    "brandId": "brand",
+    "sourceInstanceId": "instance",
+    "mandateRef": "mandate",
+    "allowedJobsiteIds": [
+      "00000000-0000-4000-8000-000000000001"
+    ],
+    "inventoryComplete": true,
+    "exportPairVerified": true,
+    "exportRef": "export1",
+    "jobsHash": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+    "galleryHash": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "jobsRevision": 2,
+    "galleryRevision": 3,
+    "registryComplete": true,
+    "registryRevision": "reg1"
+  }
+}

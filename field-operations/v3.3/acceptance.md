@@ -1,0 +1,2 @@
+# Acceptance v3.3
+Synthetic unit and actual V3.2 source integration report: test-report.json. Pending live gates: authorized private project registry reconciliation; real file inventory and hash/readback; actual image inspection and owner-confirmed phase labels; persistent immutable event and dedupe adapter; competent completion/inspection evidence; independent learning review; consent-cleared derivative to marketing; isolated restore and GE360 read-only integration. No production activation, new permissions or automated site decision. Earlier gates remain binding.

@@ -1,0 +1,151 @@
+{
+  "scope": "synthetic JS tests against inspected public Android export shape; no live source data, network or storage",
+  "passed": 36,
+  "total": 36,
+  "results": [
+    {
+      "name": "actual export shape projected",
+      "pass": true
+    },
+    {
+      "name": "UUID stable mapping",
+      "pass": true
+    },
+    {
+      "name": "no personal fields in projection",
+      "pass": true
+    },
+    {
+      "name": "metadata not actual pixels",
+      "pass": true
+    },
+    {
+      "name": "reported phase not verified",
+      "pass": true
+    },
+    {
+      "name": "reported completion not inspection",
+      "pass": true
+    },
+    {
+      "name": "no writes",
+      "pass": true
+    },
+    {
+      "name": "wrong schema rejected",
+      "pass": true
+    },
+    {
+      "name": "wrong gallery format rejected",
+      "pass": true
+    },
+    {
+      "name": "full backup not accepted as index",
+      "pass": true
+    },
+    {
+      "name": "source readback required",
+      "pass": true
+    },
+    {
+      "name": "pair scope verification required",
+      "pass": true
+    },
+    {
+      "name": "authorized local wrapper required",
+      "pass": true
+    },
+    {
+      "name": "partial inventory rejected",
+      "pass": true
+    },
+    {
+      "name": "wrong ID rejected",
+      "pass": true
+    },
+    {
+      "name": "duplicate project rejected",
+      "pass": true
+    },
+    {
+      "name": "duplicate photo rejected",
+      "pass": true
+    },
+    {
+      "name": "orphan linked photo rejected",
+      "pass": true
+    },
+    {
+      "name": "other project omitted",
+      "pass": true
+    },
+    {
+      "name": "unknown hash remains null",
+      "pass": true
+    },
+    {
+      "name": "malformed hash rejected",
+      "pass": true
+    },
+    {
+      "name": "snapshot backup v3 accepted",
+      "pass": true
+    },
+    {
+      "name": "same revision reuse",
+      "pass": true
+    },
+    {
+      "name": "new project proposal not automatic",
+      "pass": true
+    },
+    {
+      "name": "photo waits for mapping",
+      "pass": true
+    },
+    {
+      "name": "stale project revision rejected",
+      "pass": true
+    },
+    {
+      "name": "same revision changed hash",
+      "pass": true
+    },
+    {
+      "name": "stale photo revision rejected",
+      "pass": true
+    },
+    {
+      "name": "same photo revision changed hash",
+      "pass": true
+    },
+    {
+      "name": "new project revision proposal",
+      "pass": true
+    },
+    {
+      "name": "missing records not deleted",
+      "pass": true
+    },
+    {
+      "name": "duplicate map rejected",
+      "pass": true
+    },
+    {
+      "name": "incomplete register denied",
+      "pass": true
+    },
+    {
+      "name": "foreign projection rejected",
+      "pass": true
+    },
+    {
+      "name": "export revision mismatch",
+      "pass": true
+    },
+    {
+      "name": "no automatic sync",
+      "pass": true
+    }
+  ]
+}

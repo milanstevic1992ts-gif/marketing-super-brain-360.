@@ -1,0 +1,27 @@
+{
+  "exampleOnly": true,
+  "brandId": "demo",
+  "profileRevision": "r1",
+  "campaignId": "c1",
+  "strategyRevision": "s1",
+  "serviceId": "service",
+  "areaId": "area",
+  "audienceId": "aud",
+  "offerId": "offer",
+  "differentiatorId": "diff",
+  "customerNeed": "need",
+  "objection": "objection",
+  "hypothesis": "testable hypothesis",
+  "ctaId": "contact",
+  "channels": [
+    "web"
+  ],
+  "measurement": {
+    "metric": "qualified_inquiries",
+    "target": 3,
+    "sourceId": "register",
+    "windowDays": 28,
+    "baseline": null,
+    "baselineMissingReason": "not yet measured"
+  }
+}

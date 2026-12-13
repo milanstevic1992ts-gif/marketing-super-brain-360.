@@ -1,0 +1,21 @@
+{
+  "schemaVersion": "1.0",
+  "exampleOnly": true,
+  "jobId": "synthetic-job",
+  "brandId": "demo",
+  "campaignId": "demo-campaign",
+  "slot": "article",
+  "sourceRevision": "demo-r1",
+  "goal": "qualified inquiries",
+  "audience": "synthetic audience",
+  "offer": "synthetic offer",
+  "reasonToChoose": "synthetic differentiator",
+  "hypothesis": "testable statement",
+  "metric": "qualified_inquiries",
+  "knowledgeRefs": [],
+  "artifactRefs": [],
+  "approvalRefs": [],
+  "providerReceipt": null,
+  "learningRefs": [],
+  "state": "queued"
+}

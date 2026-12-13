@@ -1,0 +1,95 @@
+{
+  "scope": "actual existing module source regression and synthetic cross-module tests in JS isolate; mock transport and platform where necessary; no live Paperclip",
+  "regression": {
+    "orchestration/v2.5": 25,
+    "strategy/v2.6": 42,
+    "campaign/v2.7": 43,
+    "communication/v2.8": 41,
+    "economics/v2.9": 47
+  },
+  "regressionPassed": 198,
+  "integrationPassed": 20,
+  "integrationTotal": 20,
+  "results": [
+    {
+      "name": "real strategy to campaign",
+      "pass": true
+    },
+    {
+      "name": "failed strategy blocks campaign",
+      "pass": true
+    },
+    {
+      "name": "canonical key agrees with Content Factory",
+      "pass": true
+    },
+    {
+      "name": "model proposal no execution grant",
+      "pass": true
+    },
+    {
+      "name": "job-bound budget reservation",
+      "pass": true
+    },
+    {
+      "name": "zero cash budget rejects spend",
+      "pass": true
+    },
+    {
+      "name": "usage settlement",
+      "pass": true
+    },
+    {
+      "name": "real job to agent handoff",
+      "pass": true
+    },
+    {
+      "name": "handoff stale job rejected",
+      "pass": true
+    },
+    {
+      "name": "independent review",
+      "pass": true
+    },
+    {
+      "name": "no publication permission",
+      "pass": true
+    },
+    {
+      "name": "deduplication feeds commercial metric",
+      "pass": true
+    },
+    {
+      "name": "matched cost per lead arithmetic",
+      "pass": true
+    },
+    {
+      "name": "cutover blocked on missing evidence",
+      "pass": true
+    },
+    {
+      "name": "mock read-only identity and assignments",
+      "pass": true
+    },
+    {
+      "name": "no exposed mutating operation",
+      "pass": true
+    },
+    {
+      "name": "identity mismatch fails closed",
+      "pass": true
+    },
+    {
+      "name": "assignment mismatch fails closed",
+      "pass": true
+    },
+    {
+      "name": "non-loopback plaintext denied",
+      "pass": true
+    },
+    {
+      "name": "failed provider response",
+      "pass": true
+    }
+  ]
+}

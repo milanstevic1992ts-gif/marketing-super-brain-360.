@@ -1,0 +1,36 @@
+import {jobKey,createJob,advance,mapStatus} from "./core.mjs";
+function runTests(){
+ const results=[];const test=(name,fn)=>{try{if(fn()!==true)throw Error("assertion failed");results.push({name,pass:true})}catch(e){results.push({name,pass:false,error:e.message})}};
+ const rejects=(fn)=>{try{fn();return false}catch{return true}};
+ const spec={jobId:"job-1",brandId:"demo",campaignId:"c1",slot:"article",sourceRevision:"r1"};
+ const p={actor:"producer",role:"producer",brandId:"demo",verified:true,ownsIssue:true},r={...p,actor:"reviewer",role:"reviewer"},d={...p,actor:"publisher",role:"publisher",deliveryAuthorized:true,approvedArtifact:"sha256:demo",currentSourceRevision:"r1",destination:"sandbox",authorizationRef:"demo-auth",budgetApproved:true},a={...p,actor:"analyst",role:"analyst",memoryReadback:true};
+ const step=(j,type,ctx,extra={})=>advance(j,{type,expectedVersion:j.version,...extra},ctx);
+ const q=createJob(spec),w=step(q,"claim",p),s=step(w,"stage",p,{artifact:"sha256:demo",sourceRevision:"r1"}),v=step(s,"review",r,{artifact:s.artifact}),x=step(v,"begin_delivery",d),u=step(x,"uncertain",d),z=step(u,"confirm_delivery",{...d,providerReadback:true},{receipt:"demo-receipt",artifact:s.artifact});
+ test("stable key across source revisions",()=>jobKey(spec)===jobKey({...spec,sourceRevision:"r2"}));
+ test("separate brands",()=>jobKey(spec)!==jobKey({...spec,brandId:"other"}));
+ test("invalid identity rejected",()=>rejects(()=>createJob({...spec,slot:""})));
+ test("checkout required",()=>rejects(()=>step(q,"claim",{...p,ownsIssue:false})));
+ test("verified context required",()=>rejects(()=>step(q,"claim",{...p,verified:false})));
+ test("stale version rejected",()=>rejects(()=>advance(w,{type:"stage",expectedVersion:0},p)));
+ test("wrong brand rejected",()=>rejects(()=>step(q,"claim",{...p,brandId:"other"})));
+ test("wrong producer rejected",()=>rejects(()=>step(w,"stage",{...p,actor:"other"},{artifact:"a",sourceRevision:"r1"})));
+ test("stale artifact source rejected",()=>rejects(()=>step(w,"stage",p,{artifact:"a",sourceRevision:"r2"})));
+ test("independent review required",()=>rejects(()=>step(s,"review",{...r,actor:p.actor},{artifact:s.artifact})));
+ test("review binds exact artifact",()=>rejects(()=>step(s,"review",r,{artifact:"different"})));
+ test("no unauthorized delivery",()=>rejects(()=>step(v,"begin_delivery",{...d,deliveryAuthorized:false})));
+ test("no unapproved budget",()=>rejects(()=>step(v,"begin_delivery",{...d,budgetApproved:false})));
+ test("stale source blocks delivery",()=>rejects(()=>step(v,"begin_delivery",{...d,currentSourceRevision:"r2"})));
+ test("changed artifact blocks delivery",()=>rejects(()=>step(v,"begin_delivery",{...d,approvedArtifact:"different"})));
+ test("uncertain delivery blocks repeat",()=>rejects(()=>step(u,"begin_delivery",d)));
+ test("absence must be verified",()=>rejects(()=>step(u,"confirm_absent",d)));
+ test("verified absence permits new authorization check",()=>step(u,"confirm_absent",{...d,providerAbsenceVerified:true}).state==="approved");
+ test("receipt requires provider readback",()=>rejects(()=>step(u,"confirm_delivery",d,{receipt:"r",artifact:s.artifact})));
+ test("receipt cannot switch destination",()=>rejects(()=>step(u,"confirm_delivery",{...d,providerReadback:true,destination:"other"},{receipt:"r",artifact:s.artifact})));
+ test("no repeat after delivery",()=>rejects(()=>step(z,"begin_delivery",d)));
+ test("learning requires memory readback",()=>rejects(()=>step(z,"record_learning",{...a,memoryReadback:false},{learningId:"l1"})));
+ test("full lifecycle",()=>step(z,"record_learning",a,{learningId:"l1"}).state==="measured");
+ test("uncertain maps to blocked",()=>mapStatus("reconcile")==="blocked");
+ test("unknown status rejected",()=>rejects(()=>mapStatus("invented")));
+ return results;
+}
+const results=runTests(); console.log(JSON.stringify(results,null,2)); if(results.some(x=>!x.pass))process.exitCode=1;

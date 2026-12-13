@@ -1,0 +1,45 @@
+{
+  "exampleOnly": true,
+  "brandId": "demo",
+  "revision": "r1",
+  "areas": [
+    {
+      "id": "area"
+    }
+  ],
+  "audiences": [
+    {
+      "id": "aud"
+    }
+  ],
+  "ctaIds": [
+    "contact"
+  ],
+  "services": [
+    {
+      "id": "service",
+      "areaIds": [
+        "area"
+      ],
+      "audienceIds": [
+        "aud"
+      ],
+      "offers": [
+        {
+          "id": "offer",
+          "evidenceRefs": [
+            "ev1"
+          ]
+        }
+      ],
+      "differentiators": [
+        {
+          "id": "diff",
+          "evidenceRefs": [
+            "ev2"
+          ]
+        }
+      ]
+    }
+  ]
+}

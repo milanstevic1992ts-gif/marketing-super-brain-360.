@@ -1,0 +1,123 @@
+{
+  "environment": "JavaScript isolate; identical function and test harness used to generate source files; standalone Node runner not executed",
+  "synthetic": true,
+  "passed": 19,
+  "failed": 0,
+  "tests": [
+    {
+      "name": "new event",
+      "expected": "propose",
+      "actual": "propose",
+      "pass": true
+    },
+    {
+      "name": "unknown kind",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "extra payload",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "wrong brand",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "stale revision",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "no permission",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "unreadable evidence",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "unverified evidence",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "incomplete registry",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "reuse",
+      "expected": "reuse",
+      "actual": "reuse",
+      "pass": true
+    },
+    {
+      "name": "duplicate",
+      "expected": "duplicate",
+      "actual": "duplicate",
+      "pass": true
+    },
+    {
+      "name": "conflicting event",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "missing job mapping",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "duplicate jobs",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "changed source",
+      "expected": "review_revision",
+      "actual": "review_revision",
+      "pass": true
+    },
+    {
+      "name": "delivery uncertain",
+      "expected": "reconcile",
+      "actual": "reconcile",
+      "pass": true
+    },
+    {
+      "name": "reconcile before duplicate",
+      "expected": "reconcile",
+      "actual": "reconcile",
+      "pass": true
+    },
+    {
+      "name": "invalid job",
+      "expected": "blocked",
+      "actual": "blocked",
+      "pass": true
+    },
+    {
+      "name": "separate source",
+      "expected": "propose",
+      "actual": "propose",
+      "pass": true
+    }
+  ],
+  "live": false
+}

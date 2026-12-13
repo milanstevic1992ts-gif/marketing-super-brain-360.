@@ -1,0 +1,11 @@
+# Market Intelligence Engine 1.0 — enterprise candidate
+Market research is a specialization of the corporate research department, not a new active role. The current marketing-only runtime, owner mandate, budget and schedules remain unchanged.
+
+## Private intake
+Retrieve the authorized market-intelligence staging material in the existing restricted research-and-sources folder. Reconcile with the existing canonical knowledge register and Memory Core; do not create a competing knowledge authority. Keep reports, business strategy, private links, data and real records out of public Git. Separate source evidence from observed values, estimates, hypotheses and measured outcomes. Initial user-supplied data is observed until independently reviewed; stale is an orthogonal flag, not a lifecycle state. Preserve source, geography, definition, unit, reference and retrieval dates, limitations, reviewer and revision. Never promote an untested hypothesis.
+
+## Research and handoffs
+Use primary sources first; distinguish asking prices from transactions, legal proposals from effective law, demographic counts from ownership or demand, and unlike series. No profiling from nationality or other sensitive characteristics. Track demographics, building stock, property, regulations, incentives, competition, weather, local institutions and measured search demand. Propose a source-specific review cadence, monthly report and threshold alerts; thresholds are signals for review, not proof of harm or causation. No duplicate scheduler. Send minimized, approved findings via corporate V3.2 and communication V2.8 contracts. Strategy V2.6 may assess opportunities; operations V3.3 provides authorized aggregate outcomes. Marketing receives approved derivatives only; no autonomous campaigns, spending, publication or contact.
+
+## Acceptance
+Verify private file readback, provenance, independent source review, deduplication and canonical persistence; test agent retrieval and expiring grants; review owner mandate and scheduler before activation. Paperclip remains a candidate orchestrator. This document is a reference protocol, not an installed agent or running service. No live market data or private records in this release.

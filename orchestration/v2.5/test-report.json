@@ -1,0 +1,107 @@
+{
+  "scope": "synthetic pure functions executed in JavaScript isolate; no live runtime",
+  "passed": 25,
+  "total": 25,
+  "results": [
+    {
+      "name": "stable key across source revisions",
+      "pass": true
+    },
+    {
+      "name": "separate brands",
+      "pass": true
+    },
+    {
+      "name": "invalid identity rejected",
+      "pass": true
+    },
+    {
+      "name": "checkout required",
+      "pass": true
+    },
+    {
+      "name": "verified context required",
+      "pass": true
+    },
+    {
+      "name": "stale version rejected",
+      "pass": true
+    },
+    {
+      "name": "wrong brand rejected",
+      "pass": true
+    },
+    {
+      "name": "wrong producer rejected",
+      "pass": true
+    },
+    {
+      "name": "stale artifact source rejected",
+      "pass": true
+    },
+    {
+      "name": "independent review required",
+      "pass": true
+    },
+    {
+      "name": "review binds exact artifact",
+      "pass": true
+    },
+    {
+      "name": "no unauthorized delivery",
+      "pass": true
+    },
+    {
+      "name": "no unapproved budget",
+      "pass": true
+    },
+    {
+      "name": "stale source blocks delivery",
+      "pass": true
+    },
+    {
+      "name": "changed artifact blocks delivery",
+      "pass": true
+    },
+    {
+      "name": "uncertain delivery blocks repeat",
+      "pass": true
+    },
+    {
+      "name": "absence must be verified",
+      "pass": true
+    },
+    {
+      "name": "verified absence permits new authorization check",
+      "pass": true
+    },
+    {
+      "name": "receipt requires provider readback",
+      "pass": true
+    },
+    {
+      "name": "receipt cannot switch destination",
+      "pass": true
+    },
+    {
+      "name": "no repeat after delivery",
+      "pass": true
+    },
+    {
+      "name": "learning requires memory readback",
+      "pass": true
+    },
+    {
+      "name": "full lifecycle",
+      "pass": true
+    },
+    {
+      "name": "uncertain maps to blocked",
+      "pass": true
+    },
+    {
+      "name": "unknown status rejected",
+      "pass": true
+    }
+  ]
+}

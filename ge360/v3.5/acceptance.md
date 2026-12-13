@@ -1,0 +1,2 @@
+# Acceptance
+Synthetic reference tests in test-report.json. Pending: owner enterprise mandate and brand/source mapping; actual installed export schema/revision verification; trusted local minimized projection wrapper; scope and credential tests; isolated real export pilot without PII transmission; compare mapping, readback and replay; transactional persistence, retention and deletion reconciliation; actual original media access and V3.3 evidence review. No GE360 modifications or release build. Next V3.6 cross-department learning after this candidate.

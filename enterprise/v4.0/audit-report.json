@@ -1,0 +1,290 @@
+{
+  "baselineCommit": "9f6a50c3728401972d609426e1972678dca130ea",
+  "baselineTree": "6764d7e978ddf18fb9c065b182a7dd33612ccdf2",
+  "regressionSourceCommit": "26dd7040f0057e13b161908cb61d0273928bfc62",
+  "regression": [
+    {
+      "path": "memory-core/test.mjs",
+      "total": 19,
+      "passed": 19,
+      "environment": "js_isolate"
+    },
+    {
+      "path": "content-factory/core.test.mjs",
+      "total": 12,
+      "passed": 12,
+      "environment": "js_isolate"
+    },
+    {
+      "path": "conversion/core.test.mjs",
+      "total": 14,
+      "passed": 14,
+      "environment": "js_isolate"
+    },
+    {
+      "path": "evolution/core.test.mjs",
+      "total": 22,
+      "passed": 22,
+      "environment": "js_isolate"
+    },
+    {
+      "path": "wordpress-design/v1.4/render.test.mjs",
+      "total": 23,
+      "passed": 23,
+      "environment": "js_isolate"
+    },
+    {
+      "path": "creative/v1.5/core.test.mjs",
+      "total": 22,
+      "passed": 22,
+      "environment": "js_isolate"
+    },
+    {
+      "path": "photo/v1.6/core.test.mjs",
+      "total": 28,
+      "passed": 28,
+      "environment": "js_isolate"
+    },
+    {
+      "path": "production/v1.7/core.test.mjs",
+      "total": 30,
+      "passed": 30,
+      "environment": "js_isolate"
+    },
+    {
+      "path": "editorial/v2.1/core.test.mjs",
+      "total": 14,
+      "passed": 14,
+      "environment": "js_isolate"
+    },
+    {
+      "path": "copywriting/v2.2/core.test.mjs",
+      "total": 22,
+      "passed": 22,
+      "environment": "js_isolate"
+    },
+    {
+      "path": "seo/v2.3/core.test.mjs",
+      "total": 22,
+      "passed": 22,
+      "environment": "js_isolate"
+    },
+    {
+      "path": "competitor/v2.4/core.test.mjs",
+      "total": 23,
+      "passed": 23,
+      "environment": "js_isolate"
+    },
+    {
+      "path": "orchestration/v2.5/core.test.mjs",
+      "total": 25,
+      "passed": 25,
+      "environment": "js_isolate"
+    },
+    {
+      "path": "strategy/v2.6/core.test.mjs",
+      "total": 42,
+      "passed": 42,
+      "environment": "js_isolate"
+    },
+    {
+      "path": "campaign/v2.7/core.test.mjs",
+      "total": 43,
+      "passed": 43,
+      "environment": "js_isolate"
+    },
+    {
+      "path": "communication/v2.8/core.test.mjs",
+      "total": 41,
+      "passed": 41,
+      "environment": "js_isolate"
+    },
+    {
+      "path": "economics/v2.9/core.test.mjs",
+      "total": 47,
+      "passed": 47,
+      "environment": "js_isolate"
+    },
+    {
+      "path": "integration/v3.0/core.test.mjs",
+      "total": 20,
+      "passed": 20,
+      "environment": "js_isolate"
+    },
+    {
+      "path": "corporate/v3.2/core.test.mjs",
+      "total": 47,
+      "passed": 47,
+      "environment": "js_isolate"
+    },
+    {
+      "path": "field-operations/v3.3/core.test.mjs",
+      "total": 48,
+      "passed": 48,
+      "environment": "js_isolate"
+    },
+    {
+      "path": "technical-research/v3.4/core.test.mjs",
+      "total": 46,
+      "passed": 46,
+      "environment": "js_isolate"
+    },
+    {
+      "path": "ge360/v3.5/core.test.mjs",
+      "total": 36,
+      "passed": 36,
+      "environment": "js_isolate"
+    },
+    {
+      "path": "learning/v3.6/core.test.mjs",
+      "total": 42,
+      "passed": 42,
+      "environment": "js_isolate"
+    },
+    {
+      "path": "stability/v3.1/test_store.py",
+      "total": 18,
+      "passed": 18,
+      "environment": "local_python_sqlite_3.46.1"
+    }
+  ],
+  "regressionPassed": 706,
+  "regressionTotal": 706,
+  "newPassed": 30,
+  "newTotal": 30,
+  "totalPassed": 736,
+  "totalChecks": 736,
+  "newResults": [
+    {
+      "name": "isolated startup candidate",
+      "pass": true
+    },
+    {
+      "name": "startup never grants execution",
+      "pass": true
+    },
+    {
+      "name": "reject companyId",
+      "pass": true
+    },
+    {
+      "name": "reject brandId",
+      "pass": true
+    },
+    {
+      "name": "reject department",
+      "pass": true
+    },
+    {
+      "name": "reject currentIdentityRevision",
+      "pass": true
+    },
+    {
+      "name": "reject baselineCommit",
+      "pass": true
+    },
+    {
+      "name": "reject identityApproved",
+      "pass": true
+    },
+    {
+      "name": "reject checkpointReadback",
+      "pass": true
+    },
+    {
+      "name": "reject mandateExpiresAt",
+      "pass": true
+    },
+    {
+      "name": "reject externalWritesDisabled",
+      "pass": true
+    },
+    {
+      "name": "reject schedulerDisabled",
+      "pass": true
+    },
+    {
+      "name": "reject zeroExternalSpend",
+      "pass": true
+    },
+    {
+      "name": "reject syntheticDataOnly",
+      "pass": true
+    },
+    {
+      "name": "reject oldSchedulerUnchanged",
+      "pass": true
+    },
+    {
+      "name": "no production startup",
+      "pass": true
+    },
+    {
+      "name": "missing live evidence blocks",
+      "pass": true
+    },
+    {
+      "name": "even full evidence manual only",
+      "pass": true
+    },
+    {
+      "name": "expired proof blocked",
+      "pass": true
+    },
+    {
+      "name": "foreign brand proof blocked",
+      "pass": true
+    },
+    {
+      "name": "unverified proof blocked",
+      "pass": true
+    },
+    {
+      "name": "wrong release proof blocked",
+      "pass": true
+    },
+    {
+      "name": "operations event reaches corporate staging",
+      "pass": true
+    },
+    {
+      "name": "independent reviewed revision",
+      "pass": true
+    },
+    {
+      "name": "verified derivative handoff",
+      "pass": true
+    },
+    {
+      "name": "consent revoked blocks handoff",
+      "pass": true
+    },
+    {
+      "name": "receipt excludes raw source",
+      "pass": true
+    },
+    {
+      "name": "feedback reaches corporate memory",
+      "pass": true
+    },
+    {
+      "name": "feedback not causal or promoted",
+      "pass": true
+    },
+    {
+      "name": "revoked grant prevents reuse",
+      "pass": true
+    }
+  ],
+  "scope": "23 JavaScript suites re-executed from read-back source (ES imports adapted in isolate; CSS/JSON fixture bytes supplied directly; Paperclip URL/timeout/transport mocked), 18 local SQLite disk tests with matching Git blob hashes. Later commits checked as documentation/manifest only. New synthetic V3.3/V3.2/V3.6 chain. No live integrations or private data.",
+  "sqliteSourceBlobs": {
+    "store": "3a4b515b27741699923671bf6e8072883dc4edd6",
+    "test": "df43b52ae7be362e990ddff85c520d6a539985ce"
+  },
+  "notRerun": [
+    "photo/v1.6 Python raster adapter",
+    "historical separately reported production integration fixture",
+    "live provider and private restore tests"
+  ],
+  "liveReadiness": "blocked"
+}

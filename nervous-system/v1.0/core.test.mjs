@@ -1,0 +1,10 @@
+import {planSignal} from './core.mjs';
+function runTests(planSignal) {
+ const s={schemaVersion:1,eventId:"e1",brandId:"b1",sourceId:"src1",sourceRevision:"r1",subjectId:"s1",kind:"job_completed",evidenceRef:"ref1"};
+ const c={authenticated:true,authorized:true,evidenceReadable:true,evidenceVerified:true,brandId:"b1",sourceId:"src1",currentRevision:"r1",registryComplete:true,events:[],jobs:[]};
+ const p=planSignal(s,c),j={key:p.key,jobId:"j1",sourceRevision:"r1",state:"working"},e={brandId:"b1",sourceId:"src1",eventId:"e1",fingerprint:p.fingerprint,key:p.key};
+ const cases=[
+ ["new event",s,c,"propose"],["unknown kind",{...s,kind:"unknown"},c,"blocked"],["extra payload",{...s,secret:"x"},c,"blocked"],["wrong brand",s,{...c,brandId:"b2"},"blocked"],["stale revision",s,{...c,currentRevision:"r2"},"blocked"],["no permission",s,{...c,authorized:false},"blocked"],["unreadable evidence",s,{...c,evidenceReadable:false},"blocked"],["unverified evidence",s,{...c,evidenceVerified:false},"blocked"],["incomplete registry",s,{...c,registryComplete:false},"blocked"],["reuse",s,{...c,jobs:[j]},"reuse"],["duplicate",s,{...c,jobs:[j],events:[e]},"duplicate"],["conflicting event",{...s,evidenceRef:"ref2"},{...c,jobs:[j],events:[e]},"blocked"],["missing job mapping",s,{...c,events:[e]},"blocked"],["duplicate jobs",s,{...c,jobs:[j,j]},"blocked"],["changed source",{...s,eventId:"e2",sourceRevision:"r2"},{...c,currentRevision:"r2",jobs:[j]},"review_revision"],["delivery uncertain",s,{...c,jobs:[{...j,state:"delivering"}]},"reconcile"],["reconcile before duplicate",s,{...c,jobs:[{...j,state:"reconcile"}],events:[e]},"reconcile"],["invalid job",s,{...c,jobs:[{...j,state:"fake"}]},"blocked"],["separate source",{...s,sourceId:"src2"},{...c,sourceId:"src2",jobs:[j]},"propose"]];
+ return cases.map(([name,signal,context,expected])=>{const actual=planSignal(signal,context).status;return {name,expected,actual,pass:actual===expected}});
+}
+const results=runTests(planSignal); console.log(JSON.stringify(results,null,2)); if(results.some(x=>!x.pass))process.exitCode=1;

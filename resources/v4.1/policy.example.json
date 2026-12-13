@@ -1,0 +1,14 @@
+{
+  "exampleOnly": true,
+  "revision": "candidate-v4.1",
+  "reserveRamMiB": 2048,
+  "reserveDiskMiB": 2048,
+  "reserveVramMiB": 1024,
+  "maxLoadPerCpu": 0.75,
+  "maxMemoryPressurePct": 2,
+  "maxGpuTemperatureC": 80,
+  "maxGpuUtilPct": 50,
+  "maxSampleAgeMs": 15000,
+  "maxContextTokens": 4096,
+  "maxLocalConcurrent": 1
+}

@@ -1,0 +1,47 @@
+{
+  "exampleOnly": true,
+  "identity": {
+    "companyId": "demo",
+    "revision": 1,
+    "effectiveAt": "2026-12-12T12:00:00.000Z",
+    "reviewAt": "2027-01-13T12:00:00.000Z",
+    "identityRef": "profile",
+    "approvalRef": "approval",
+    "brandIds": [
+      "brandA",
+      "brandB"
+    ],
+    "departments": [
+      "leadership",
+      "operations",
+      "marketing"
+    ]
+  },
+  "observation": {
+    "companyId": "demo",
+    "brandId": "brandA",
+    "department": "operations",
+    "recordId": "obs1",
+    "subjectId": "subject",
+    "sessionId": "session",
+    "projectId": "project1",
+    "kind": "project",
+    "claimType": "observation",
+    "access": "restricted",
+    "evidenceRef": "evidence",
+    "contentRef": "content",
+    "relatedRefs": [
+      "prior"
+    ],
+    "observedAt": "2026-12-12T12:00:00.000Z",
+    "mandateRef": "mandate"
+  },
+  "shareRequest": {
+    "companyId": "demo",
+    "brandId": "brandA",
+    "recordId": "obs1",
+    "revision": 2,
+    "destinationDepartment": "marketing",
+    "purpose": "case_study"
+  }
+}

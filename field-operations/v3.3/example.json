@@ -1,0 +1,43 @@
+{
+  "exampleOnly": true,
+  "project": {
+    "companyId": "demo",
+    "brandId": "brand",
+    "projectId": "P1",
+    "revision": 1,
+    "sourceFolderId": "folder",
+    "sourceRevision": "R1",
+    "uploadComplete": true,
+    "inventoryComplete": true,
+    "assets": [
+      {
+        "assetId": "a1",
+        "fileId": "f1",
+        "fileRevision": "r1",
+        "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "kind": "image",
+        "provenance": "original",
+        "phase": "unknown",
+        "phaseStatus": "unknown",
+        "privacy": "unknown"
+      }
+    ]
+  },
+  "event": {
+    "eventId": "E1",
+    "sessionId": "S1",
+    "subjectId": "subject",
+    "projectId": "P1",
+    "expectedProjectRevision": 1,
+    "sourceRevision": "R1",
+    "type": "phase_observation",
+    "claimType": "observed",
+    "evidenceType": "visual",
+    "evidenceRef": "ev",
+    "contentRef": "content",
+    "assetIds": [
+      "a1"
+    ],
+    "observedAt": "2026-12-12T12:00:00.000Z"
+  }
+}

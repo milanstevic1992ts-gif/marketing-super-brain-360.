@@ -1,0 +1,25 @@
+{
+  "passed": 18,
+  "total": 18,
+  "tests": [
+    "first commit",
+    "idempotent replay",
+    "changed replay rejected",
+    "stale revision rejected",
+    "scope isolation",
+    "scope distinct event",
+    "reopen persists",
+    "concurrent CAS one winner",
+    "version after race",
+    "process crash simulated",
+    "uncommitted write rolled back",
+    "backup checksum",
+    "backup cannot overwrite",
+    "backup cannot target original",
+    "isolated restore record",
+    "restore retains event history",
+    "corrupt record fails closed",
+    "unknown schema rejected"
+  ],
+  "sqlite": "3.46.1"
+}

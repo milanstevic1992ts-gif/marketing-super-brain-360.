@@ -1,0 +1,199 @@
+{
+  "scope": "synthetic JavaScript reference tests and direct V3.2 source integration; no real project data or persistence",
+  "passed": 48,
+  "total": 48,
+  "results": [
+    {
+      "name": "complete inventory",
+      "pass": true
+    },
+    {
+      "name": "scope isolation",
+      "pass": true
+    },
+    {
+      "name": "authorization required",
+      "pass": true
+    },
+    {
+      "name": "partial upload not finalized",
+      "pass": true
+    },
+    {
+      "name": "ready evidence required",
+      "pass": true
+    },
+    {
+      "name": "inventory readback required",
+      "pass": true
+    },
+    {
+      "name": "stale project revision",
+      "pass": true
+    },
+    {
+      "name": "stale source",
+      "pass": true
+    },
+    {
+      "name": "empty inventory",
+      "pass": true
+    },
+    {
+      "name": "duplicate ID rejected",
+      "pass": true
+    },
+    {
+      "name": "exact duplicate grouped no deletion",
+      "pass": true
+    },
+    {
+      "name": "stable sorting",
+      "pass": true
+    },
+    {
+      "name": "source revision changes snapshot",
+      "pass": true
+    },
+    {
+      "name": "bad hash rejected",
+      "pass": true
+    },
+    {
+      "name": "unknown phase retained",
+      "pass": true
+    },
+    {
+      "name": "unverified phase rejected",
+      "pass": true
+    },
+    {
+      "name": "confirmed phase needs evidence",
+      "pass": true
+    },
+    {
+      "name": "confirmed phase accepted",
+      "pass": true
+    },
+    {
+      "name": "derivative needs parent",
+      "pass": true
+    },
+    {
+      "name": "no publication authority",
+      "pass": true
+    },
+    {
+      "name": "visual observation staged",
+      "pass": true
+    },
+    {
+      "name": "stale event revision",
+      "pass": true
+    },
+    {
+      "name": "wrong project event",
+      "pass": true
+    },
+    {
+      "name": "source readback",
+      "pass": true
+    },
+    {
+      "name": "future date rejected",
+      "pass": true
+    },
+    {
+      "name": "actual pixels required",
+      "pass": true
+    },
+    {
+      "name": "original asset required",
+      "pass": true
+    },
+    {
+      "name": "visual cannot prove material",
+      "pass": true
+    },
+    {
+      "name": "material evidence accepted",
+      "pass": true
+    },
+    {
+      "name": "visual cannot prove completion",
+      "pass": true
+    },
+    {
+      "name": "completion needs site confirmation",
+      "pass": true
+    },
+    {
+      "name": "confirmed completion observation",
+      "pass": true
+    },
+    {
+      "name": "hypothesis not fact",
+      "pass": true
+    },
+    {
+      "name": "hypothesis proposal retained",
+      "pass": true
+    },
+    {
+      "name": "correction links prior event",
+      "pass": true
+    },
+    {
+      "name": "measured check required",
+      "pass": true
+    },
+    {
+      "name": "measured check accepted",
+      "pass": true
+    },
+    {
+      "name": "no site authority",
+      "pass": true
+    },
+    {
+      "name": "closeout candidate",
+      "pass": true
+    },
+    {
+      "name": "open issues block closeout",
+      "pass": true
+    },
+    {
+      "name": "competent inspection needed",
+      "pass": true
+    },
+    {
+      "name": "stale closeout rejected",
+      "pass": true
+    },
+    {
+      "name": "no automatic completion",
+      "pass": true
+    },
+    {
+      "name": "corporate memory input",
+      "pass": true
+    },
+    {
+      "name": "learning requires event readback",
+      "pass": true
+    },
+    {
+      "name": "learning preserves hypothesis",
+      "pass": true
+    },
+    {
+      "name": "learning cannot cross brand",
+      "pass": true
+    },
+    {
+      "name": "actual V3.2 staging accepts V3.3 learning projection",
+      "pass": true
+    }
+  ]
+}
