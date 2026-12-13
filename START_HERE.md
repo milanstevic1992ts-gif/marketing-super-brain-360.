@@ -43,3 +43,6 @@ Read technical-research/v3.4/README.md. Research real authorized problems and pr
 
 ## GE360 integration candidate
 Read ge360/v3.5/README.md. GE360 remains operational authority; use authorized local export projections and stable UUID mapping. No raw private exports to cloud/Git, no automatic sync or writes. Live scope, persistence and source validation pending.
+
+## Market intelligence candidate
+Read market-intelligence/v1.0/README.md. Retrieve authorized private research staging, independently verify sources, reconcile with existing Memory Core and apply corporate handoff gates. No new active agent, publication permission or scheduler.
