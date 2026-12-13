@@ -1,0 +1,88 @@
+{
+  "exampleOnly": true,
+  "question": {
+    "companyId": "demo",
+    "brandId": "brand",
+    "researchId": "R1",
+    "revision": 1,
+    "subjectId": "subject",
+    "sessionId": "session",
+    "mandateRef": "mandate",
+    "contextRef": "context",
+    "topic": "material",
+    "risk": "elevated",
+    "question": "Compare options",
+    "hypothesis": "Candidate improves time",
+    "applicationScope": "controlled fixture",
+    "metric": "time",
+    "jurisdictionId": "jurisdiction",
+    "origin": "field_problem",
+    "projectId": "P1",
+    "problemRef": "problem"
+  },
+  "sources": [
+    {
+      "id": "A",
+      "evidenceRef": "s1",
+      "publisherId": "publisher",
+      "documentRevision": "doc1",
+      "kind": "manufacturer",
+      "retrievedAt": "2026-12-12T12:00:00.000Z",
+      "reviewAt": "2027-01-13T12:00:00.000Z",
+      "relation": "supports",
+      "applicability": "matched",
+      "access": "full"
+    },
+    {
+      "id": "B",
+      "evidenceRef": "s2",
+      "publisherId": "authority",
+      "documentRevision": "doc1",
+      "kind": "regulator",
+      "retrievedAt": "2026-12-12T12:00:00.000Z",
+      "reviewAt": "2027-01-13T12:00:00.000Z",
+      "relation": "context_only",
+      "applicability": "matched",
+      "access": "full"
+    },
+    {
+      "id": "C",
+      "evidenceRef": "s3",
+      "publisherId": "study",
+      "documentRevision": "doc1",
+      "kind": "independent_study",
+      "retrievedAt": "2026-12-12T12:00:00.000Z",
+      "reviewAt": "2027-01-13T12:00:00.000Z",
+      "relation": "supports",
+      "applicability": "matched",
+      "access": "full"
+    }
+  ],
+  "trialPlan": {
+    "trialId": "T1",
+    "researchId": "R1",
+    "researchRevision": 1,
+    "protocolRef": "protocol",
+    "metricId": "time",
+    "unit": "minutes",
+    "scopeId": "fixture",
+    "methodRevision": "M1",
+    "direction": "lower",
+    "minimumImprovement": 5,
+    "minimumSample": 3
+  },
+  "trialResult": {
+    "trialId": "T1",
+    "researchRevision": 1,
+    "evidenceRef": "actual",
+    "metricId": "time",
+    "unit": "minutes",
+    "scopeId": "fixture",
+    "methodRevision": "M1",
+    "baselineN": 3,
+    "candidateN": 3,
+    "baseline": 30,
+    "candidate": 20,
+    "safetyOrQualityFailure": false
+  }
+}

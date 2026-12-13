@@ -1,4 +1,4 @@
-# START HERE — MSB360 v3.3
+# START HERE — MSB360 v3.4
 Marketing-only brain. Read the actual current owner mandate and manifest; they define scope and effective permissions. Never assume runtime activation from documentation. Preserve all earlier revisions. No private records on public Git.
 ## Wake-up sequence
 1. governance/constitution.md and prompts/master-system.md
@@ -37,3 +37,6 @@ Read corporate/v3.2/README.md. Enterprise department architecture is design only
 
 ## Operational intelligence candidate
 Read field-operations/v3.3/README.md. Reconcile real project sources, preserve original media, distinguish observations, confirmed facts and hypotheses, stage daily work records with evidence. No automatic site decisions, GE360 changes or new operational permissions. Corporate review and sharing gates apply.
+
+## Technical research candidate
+Read technical-research/v3.4/README.md. Research real authorized problems and proactive questions, verify current sources and applicability, compare evidence under safe approved protocols, stage lessons and procedure proposals only. No automatic technical decisions, purchases or changes to site work. Existing mandates and review gates apply.

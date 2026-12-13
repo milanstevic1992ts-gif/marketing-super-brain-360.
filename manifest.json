@@ -1,6 +1,6 @@
 {
   "name": "Marketing Super Brain 360",
-  "version": "3.3.0",
+  "version": "3.4.0",
   "status": "agent_handoff_ready",
   "runtime": "dot_activation_not_confirmed",
   "operational_memory": "Google Drive",
@@ -93,5 +93,8 @@
   "enterprise_scope": "design_candidate_only_existing_marketing_mandate_unchanged",
   "operational_intelligence": "field-operations/v3.3/README.md",
   "operational_intelligence_report": "field-operations/v3.3/test-report.json",
-  "operational_intelligence_acceptance": "synthetic_and_v32_contract_integration_pass_live_project_and_persistence_pending"
+  "operational_intelligence_acceptance": "synthetic_and_v32_contract_integration_pass_live_project_and_persistence_pending",
+  "technical_research": "technical-research/v3.4/README.md",
+  "technical_research_report": "technical-research/v3.4/test-report.json",
+  "technical_research_acceptance": "synthetic_and_v32_contract_integration_pass_live_sources_trials_and_review_pending"
 }

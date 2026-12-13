@@ -1,0 +1,191 @@
+{
+  "scope": "synthetic JavaScript reference and direct V3.2 source integration; no real technical sources or field trials",
+  "passed": 46,
+  "total": 46,
+  "results": [
+    {
+      "name": "field problem creates research brief",
+      "pass": true
+    },
+    {
+      "name": "desk only",
+      "pass": true
+    },
+    {
+      "name": "no spending or site authority",
+      "pass": true
+    },
+    {
+      "name": "wrong brand",
+      "pass": true
+    },
+    {
+      "name": "stale revision",
+      "pass": true
+    },
+    {
+      "name": "missing mandate",
+      "pass": true
+    },
+    {
+      "name": "missing project",
+      "pass": true
+    },
+    {
+      "name": "field grant required",
+      "pass": true
+    },
+    {
+      "name": "unreadable context",
+      "pass": true
+    },
+    {
+      "name": "proactive research supported",
+      "pass": true
+    },
+    {
+      "name": "ambiguous proactive origin",
+      "pass": true
+    },
+    {
+      "name": "documented evidence review",
+      "pass": true
+    },
+    {
+      "name": "missing authority for elevated risk",
+      "pass": true
+    },
+    {
+      "name": "missing manufacturer source",
+      "pass": true
+    },
+    {
+      "name": "community only insufficient",
+      "pass": true
+    },
+    {
+      "name": "snippets excluded",
+      "pass": true
+    },
+    {
+      "name": "stale document excluded",
+      "pass": true
+    },
+    {
+      "name": "partial applicability excluded",
+      "pass": true
+    },
+    {
+      "name": "unverified source excluded",
+      "pass": true
+    },
+    {
+      "name": "contradiction blocks",
+      "pass": true
+    },
+    {
+      "name": "duplicate source ID rejected",
+      "pass": true
+    },
+    {
+      "name": "not compliance certification",
+      "pass": true
+    },
+    {
+      "name": "matched trial improvement",
+      "pass": true
+    },
+    {
+      "name": "criterion not met retained",
+      "pass": true
+    },
+    {
+      "name": "missing sample inconclusive",
+      "pass": true
+    },
+    {
+      "name": "different unit incomparable",
+      "pass": true
+    },
+    {
+      "name": "different method incomparable",
+      "pass": true
+    },
+    {
+      "name": "safety failure blocks",
+      "pass": true
+    },
+    {
+      "name": "quality uncertainty blocks",
+      "pass": true
+    },
+    {
+      "name": "missing measurement",
+      "pass": true
+    },
+    {
+      "name": "unverified safety review",
+      "pass": true
+    },
+    {
+      "name": "confounders required",
+      "pass": true
+    },
+    {
+      "name": "no causal inference",
+      "pass": true
+    },
+    {
+      "name": "reviewed procedure candidate",
+      "pass": true
+    },
+    {
+      "name": "no actual procedure authorization",
+      "pass": true
+    },
+    {
+      "name": "self review rejected",
+      "pass": true
+    },
+    {
+      "name": "competent review required",
+      "pass": true
+    },
+    {
+      "name": "owner approval required",
+      "pass": true
+    },
+    {
+      "name": "trial binding required",
+      "pass": true
+    },
+    {
+      "name": "current requirements required",
+      "pass": true
+    },
+    {
+      "name": "failed experiment not promoted",
+      "pass": true
+    },
+    {
+      "name": "evidence conflict not promoted",
+      "pass": true
+    },
+    {
+      "name": "research learning projection",
+      "pass": true
+    },
+    {
+      "name": "hypothesis retained",
+      "pass": true
+    },
+    {
+      "name": "learning requires readback",
+      "pass": true
+    },
+    {
+      "name": "V3.4 research projection accepted by actual V3.2 staging",
+      "pass": true
+    }
+  ]
+}
