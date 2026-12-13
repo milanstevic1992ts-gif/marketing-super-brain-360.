@@ -49,3 +49,6 @@ Read market-intelligence/v1.0/README.md. Retrieve authorized private research st
 
 ## Cross-department learning candidate
 Read learning/v3.6/README.md. Reuse verified current knowledge only via purpose-bound grants and actual readback; stage measured, failed and inconclusive outcomes for independent review. No automatic promotion, new roles, permissions or production action.
+
+## Customer intelligence candidate
+Read customer-intelligence/v1.0/README.md and retrieve the authorized existing customer baseline and addendum. Reconcile market hypotheses with real commercial outcomes via existing conversion, GE360 and corporate contracts. No duplicate CRM, new scheduler or operational permissions.
