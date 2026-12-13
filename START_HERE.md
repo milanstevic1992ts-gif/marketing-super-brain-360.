@@ -1,4 +1,4 @@
-# START HERE — MSB360 v3.0
+# START HERE — MSB360 v3.1
 Marketing-only brain. Read the actual current owner mandate and manifest; they define scope and effective permissions. Never assume runtime activation from documentation. Preserve all earlier revisions. No private records on public Git.
 ## Wake-up sequence
 1. governance/constitution.md and prompts/master-system.md
@@ -28,3 +28,6 @@ Read economics/v2.9/README.md. Verify private budget, provider entitlement, qual
 
 ## Paperclip migration candidate
 Read integration/v3.0/README.md and migration.md. Read-only preflight only; no real checkout or scheduling enabled. All live acceptance gates and existing mandate apply. Do not cut over or duplicate active agents based on synthetic tests.
+
+## Local persistence candidate
+Read stability/v3.1/README.md. Only a local storage primitive; no production migration, authenticated service, domain integration or live activation. Keep actual records private.

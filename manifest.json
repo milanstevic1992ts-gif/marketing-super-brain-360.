@@ -1,6 +1,6 @@
 {
   "name": "Marketing Super Brain 360",
-  "version": "3.0.0",
+  "version": "3.1.0",
   "status": "agent_handoff_ready",
   "runtime": "dot_activation_not_confirmed",
   "operational_memory": "Google Drive",
@@ -83,5 +83,8 @@
   "paperclip_integration": "integration/v3.0/README.md",
   "paperclip_preflight": "integration/v3.0/preflight.mjs",
   "paperclip_integration_report": "integration/v3.0/test-report.json",
-  "paperclip_integration_acceptance": "synthetic_cross_module_pass_read_only_preflight_live_pending"
+  "paperclip_integration_acceptance": "synthetic_cross_module_pass_read_only_preflight_live_pending",
+  "core_stability": "stability/v3.1/README.md",
+  "core_stability_report": "stability/v3.1/test-report.json",
+  "core_stability_acceptance": "local_sqlite_18_checks_pass_domain_adapter_and_debian_pending"
 }
