@@ -1,6 +1,6 @@
 {
   "name": "Marketing Super Brain 360",
-  "version": "3.6.0",
+  "version": "4.0.0",
   "status": "agent_handoff_ready",
   "runtime": "dot_activation_not_confirmed",
   "operational_memory": "Google Drive",
@@ -110,5 +110,10 @@
   "economic_intelligence": "economic-intelligence/v1.0/README.md",
   "economic_intelligence_acceptance": "private_mandate_staged_live_cost_reconciliation_financial_review_and_runtime_pending",
   "executive_intelligence": "executive-intelligence/v1.0/README.md",
-  "executive_intelligence_acceptance": "private_protocol_staged_live_decision_pilot_independent_review_and_runtime_pending"
+  "executive_intelligence_acceptance": "private_protocol_staged_live_decision_pilot_independent_review_and_runtime_pending",
+  "enterprise_release": "enterprise/v4.0/README.md",
+  "enterprise_audit": "enterprise/v4.0/audit-report.json",
+  "enterprise_source_index": "enterprise/v4.0/source-index.json",
+  "enterprise_bootstrap": "enterprise/v4.0/agent-bootstrap.md",
+  "enterprise_release_acceptance": "consolidated_candidate_regression_pass_live_runtime_blocked"
 }

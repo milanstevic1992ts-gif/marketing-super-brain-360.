@@ -1,4 +1,4 @@
-# START HERE — MSB360 v3.6
+# START HERE — MSB360 v4.0
 Marketing-only brain. Read the actual current owner mandate and manifest; they define scope and effective permissions. Never assume runtime activation from documentation. Preserve all earlier revisions. No private records on public Git.
 ## Wake-up sequence
 1. governance/constitution.md and prompts/master-system.md
@@ -58,3 +58,6 @@ Read economic-intelligence/v1.0/README.md and retrieve the authorized private ma
 
 ## Executive intelligence candidate
 Read executive-intelligence/v1.0/README.md and retrieve the authorized private executive protocol. Consolidate reviewed departmental inputs into owner decision proposals with scope, risk, feasibility, metrics and review date. Existing mandate, access, orchestration, budget and acceptance gates remain binding. No new executive authority, duplicate register or scheduler.
+
+## Enterprise V4.0 unified entry
+Read enterprise/v4.0/README.md, master-identity.md and agent-bootstrap.md before optional enterprise candidate modules. Use source-index.json to locate pinned baseline contracts and audit-report.json for tested scope. No production authorization; activation-plan.md live gates remain pending. Existing marketing mandate and all existing schedules prevail.
