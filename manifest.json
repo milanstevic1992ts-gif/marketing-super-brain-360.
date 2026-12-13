@@ -99,5 +99,7 @@
   "technical_research_acceptance": "synthetic_and_v32_contract_integration_pass_live_sources_trials_and_review_pending",
   "ge360_integration": "ge360/v3.5/README.md",
   "ge360_integration_report": "ge360/v3.5/test-report.json",
-  "ge360_integration_acceptance": "public_source_contract_inspected_synthetic_projection_pass_live_scoped_adapter_pending"
+  "ge360_integration_acceptance": "public_source_contract_inspected_synthetic_projection_pass_live_scoped_adapter_pending",
+  "market_intelligence": "market-intelligence/v1.0/README.md",
+  "market_intelligence_acceptance": "private_intake_staged_source_review_canonical_registration_and_runtime_pending"
 }
