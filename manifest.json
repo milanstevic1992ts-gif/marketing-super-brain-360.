@@ -1,6 +1,6 @@
 {
   "name": "Marketing Super Brain 360",
-  "version": "3.1.0",
+  "version": "3.2.0",
   "status": "agent_handoff_ready",
   "runtime": "dot_activation_not_confirmed",
   "operational_memory": "Google Drive",
@@ -86,5 +86,9 @@
   "paperclip_integration_acceptance": "synthetic_cross_module_pass_read_only_preflight_live_pending",
   "core_stability": "stability/v3.1/README.md",
   "core_stability_report": "stability/v3.1/test-report.json",
-  "core_stability_acceptance": "local_sqlite_18_checks_pass_domain_adapter_and_debian_pending"
+  "core_stability_acceptance": "local_sqlite_18_checks_pass_domain_adapter_and_debian_pending",
+  "corporate_identity_memory": "corporate/v3.2/README.md",
+  "corporate_identity_memory_report": "corporate/v3.2/test-report.json",
+  "corporate_identity_memory_acceptance": "synthetic_contract_pass_private_identity_mandate_persistence_and_live_pilot_pending",
+  "enterprise_scope": "design_candidate_only_existing_marketing_mandate_unchanged"
 }

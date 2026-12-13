@@ -1,0 +1,195 @@
+{
+  "scope": "synthetic pure functions executed in JavaScript isolate; no private data, storage, permissions or runtime verified",
+  "passed": 47,
+  "total": 47,
+  "results": [
+    {
+      "name": "approved identity",
+      "pass": true
+    },
+    {
+      "name": "identity does not grant authority",
+      "pass": true
+    },
+    {
+      "name": "expired profile",
+      "pass": true
+    },
+    {
+      "name": "wrong company",
+      "pass": true
+    },
+    {
+      "name": "stale revision",
+      "pass": true
+    },
+    {
+      "name": "unapproved identity",
+      "pass": true
+    },
+    {
+      "name": "brand access denied",
+      "pass": true
+    },
+    {
+      "name": "unknown department",
+      "pass": true
+    },
+    {
+      "name": "capture staged only",
+      "pass": true
+    },
+    {
+      "name": "no actual write claim",
+      "pass": true
+    },
+    {
+      "name": "cross brand capture blocked",
+      "pass": true
+    },
+    {
+      "name": "cross department capture blocked",
+      "pass": true
+    },
+    {
+      "name": "mandate mismatch",
+      "pass": true
+    },
+    {
+      "name": "authorization needed",
+      "pass": true
+    },
+    {
+      "name": "source readback required",
+      "pass": true
+    },
+    {
+      "name": "inaccessible prior ref",
+      "pass": true
+    },
+    {
+      "name": "future observation rejected",
+      "pass": true
+    },
+    {
+      "name": "raw URL blocked as opaque reference",
+      "pass": true
+    },
+    {
+      "name": "project ID mandatory",
+      "pass": true
+    },
+    {
+      "name": "public data classification denied",
+      "pass": true
+    },
+    {
+      "name": "review creates new revision",
+      "pass": true
+    },
+    {
+      "name": "source observation preserved",
+      "pass": true
+    },
+    {
+      "name": "self review rejected",
+      "pass": true
+    },
+    {
+      "name": "unpersisted revision gate",
+      "pass": true
+    },
+    {
+      "name": "stale review",
+      "pass": true
+    },
+    {
+      "name": "wrong department review",
+      "pass": true
+    },
+    {
+      "name": "conflict unresolved",
+      "pass": true
+    },
+    {
+      "name": "hypothesis cannot become fact directly",
+      "pass": true
+    },
+    {
+      "name": "identity requires owner review",
+      "pass": true
+    },
+    {
+      "name": "owner approved identity eligible",
+      "pass": true
+    },
+    {
+      "name": "measured claim requires measurement verification",
+      "pass": true
+    },
+    {
+      "name": "negative outcomes retained",
+      "pass": true
+    },
+    {
+      "name": "verified minimized derivative eligible",
+      "pass": true
+    },
+    {
+      "name": "no publication grant",
+      "pass": true
+    },
+    {
+      "name": "raw source ref excluded",
+      "pass": true
+    },
+    {
+      "name": "no unreviewed transfer",
+      "pass": true
+    },
+    {
+      "name": "cross brand sharing denied",
+      "pass": true
+    },
+    {
+      "name": "stale revision sharing denied",
+      "pass": true
+    },
+    {
+      "name": "expired grant",
+      "pass": true
+    },
+    {
+      "name": "wrong purpose",
+      "pass": true
+    },
+    {
+      "name": "wrong recipient department",
+      "pass": true
+    },
+    {
+      "name": "raw content cannot be derivative",
+      "pass": true
+    },
+    {
+      "name": "consent required for project marketing",
+      "pass": true
+    },
+    {
+      "name": "privacy review required",
+      "pass": true
+    },
+    {
+      "name": "rights review required",
+      "pass": true
+    },
+    {
+      "name": "destination access required",
+      "pass": true
+    },
+    {
+      "name": "derivative readback required",
+      "pass": true
+    }
+  ]
+}
